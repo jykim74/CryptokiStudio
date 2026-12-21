@@ -61,7 +61,8 @@ DecryptDlg::DecryptDlg(QWidget *parent) :
 
 DecryptDlg::~DecryptDlg()
 {
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 
     if( status_type_ == STATUS_INIT || status_type_ == STATUS_UPDATE )
         resetFinal();
@@ -1125,9 +1126,16 @@ void DecryptDlg::runFileDecryptThread()
 
 void DecryptDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        manApplet->warningBox( tr("Thread task is running"), this );
+        return;
+    }
 
     thread_ = new DecryptThread;
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
 
     QString strSrcFile = mSrcFileText->text();
 

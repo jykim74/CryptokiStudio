@@ -58,7 +58,8 @@ SignDlg::SignDlg(QWidget *parent) :
 
 SignDlg::~SignDlg()
 {
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 
     if( status_type_ == STATUS_INIT || status_type_ == STATUS_UPDATE )
         resetFinal();
@@ -920,9 +921,16 @@ void SignDlg::runFileSignThread()
 
 void SignDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        manApplet->warningBox( tr("Thread task is running"), this );
+        return;
+    }
 
     thread_ = new SignThread;
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
 
     QString strSrcFile = mSrcFileText->text();
 

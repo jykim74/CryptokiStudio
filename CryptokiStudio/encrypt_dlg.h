@@ -78,7 +78,7 @@ private:
     void setStatusFinal( int rv );
     void setStatusEncrypt( int rv );
 
-    void setMechanism( void *pMech );
+    int setMechanism( void *pMech );
     void freeMechanism( void *pMech );
     void resetFinal();
 

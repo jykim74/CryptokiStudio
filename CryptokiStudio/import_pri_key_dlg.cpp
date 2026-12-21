@@ -1971,6 +1971,17 @@ int ImportPriKeyDlg::createEDPublicKey( JRawKeyVal *pRawKeyVal )
 
     setPubBoolTemplate( sTemplate, uCount );
 
+    rv = manApplet->cryptokiAPI()->CreateObject( hSession, sTemplate, uCount, &hObject );
+    if( rv != CKR_OK )
+    {
+        manApplet->warnLog( tr("CreateObject failed [%1]").arg(P11ERR(rv)), this );
+        goto end;
+    }
+
+    manApplet->log( QString("EdDSA public key handle: %1").arg(hObject) );
+
+
+end :
     JS_BIN_reset( &binECPoint );
     JS_BIN_reset( &binSubject );
     JS_BIN_reset( &binID );
@@ -2095,6 +2106,17 @@ int ImportPriKeyDlg::createEDPrivateKey( JRawKeyVal *pRawKeyVal )
 
     setPriBoolTemplate( sTemplate, uCount );
 
+    rv = manApplet->cryptokiAPI()->CreateObject( hSession, sTemplate, uCount, &hObject );
+    if( rv != CKR_OK )
+    {
+        manApplet->warnLog( tr("CreateObject failed [%1]").arg(P11ERR(rv)), this );
+        goto end;
+    }
+
+    manApplet->log( QString("EdDSA private key handle: %1").arg(hObject) );
+
+
+end :
     JS_BIN_reset( &binValue );
     JS_BIN_reset( &binSubject );
     JS_BIN_reset( &binPub );
@@ -2701,6 +2723,15 @@ int ImportPriKeyDlg::createPQCPublicKey( JRawKeyVal *pRawKeyVal )
 
     setPubBoolTemplate( sTemplate, uCount );
 
+    rv = manApplet->cryptokiAPI()->CreateObject( hSession, sTemplate, uCount, &hObject );
+    if( rv != CKR_OK )
+    {
+        manApplet->warnLog( tr("CreateObject failed [%1]").arg(P11ERR(rv)), this );
+        goto end;
+    }
+
+    manApplet->log( QString("PQC public key handle: %1").arg(hObject) );
+end :
     JS_BIN_reset( &binValue );
     JS_BIN_reset( &binSubject );
     JS_BIN_reset( &binID );
@@ -2833,7 +2864,17 @@ int ImportPriKeyDlg::createPQCPrivateKey( JRawKeyVal *pRawKeyVal )
     uCount++;
 
     setPriBoolTemplate( sTemplate, uCount );
+    rv = manApplet->cryptokiAPI()->CreateObject( hSession, sTemplate, uCount, &hObject );
+    if( rv != CKR_OK )
+    {
+        manApplet->warnLog( tr("CreateObject failed [%1]").arg(P11ERR(rv)), this );
+        goto end;
+    }
 
+    manApplet->log( QString("PQC private key handle: %1").arg(hObject) );
+
+
+end :
     JS_BIN_reset( &binValue );
     JS_BIN_reset( &binSubject );
     JS_BIN_reset( &binPub );

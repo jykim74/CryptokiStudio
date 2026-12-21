@@ -59,7 +59,8 @@ EncryptDlg::EncryptDlg(QWidget *parent) :
 
 EncryptDlg::~EncryptDlg()
 {
-    if( thread_ ) delete thread_;
+//    if( thread_ ) delete thread_;
+    if( thread_ ) thread_->deleteLater();
 
     if( status_type_ == STATUS_INIT || status_type_ == STATUS_UPDATE )
         resetFinal();
@@ -161,10 +162,10 @@ void EncryptDlg::initUI()
     resize(width(), minimumSizeHint().height());
 }
 
-void EncryptDlg::setMechanism( void *pMech )
+int EncryptDlg::setMechanism( void *pMech )
 {
     int rv = -1;
-    if( pMech == NULL ) return;
+    if( pMech == NULL ) return JSR_ERR;
     CK_MECHANISM_PTR pPtr = (CK_MECHANISM *)pMech;
     long nMech = JS_PKCS11_GetCKMType( mMechCombo->currentText().toStdString().c_str());
 
@@ -184,7 +185,7 @@ void EncryptDlg::setMechanism( void *pMech )
         if( rv < 0 )
         {
             manApplet->formatWarn( rv, this );
-            return;
+            return rv;
         }
 
         setAES_GCMParam( &binIV, &binAAD, nReqLen, pPtr );
@@ -205,7 +206,7 @@ void EncryptDlg::setMechanism( void *pMech )
         if( rv < 0 )
         {
             manApplet->formatWarn( rv, this );
-            return;
+            return rv;
         }
 
         setAES_CCMParam( &binIV, &binAAD, nSrcLen, nReqLen, pPtr );
@@ -223,7 +224,7 @@ void EncryptDlg::setMechanism( void *pMech )
         if( rv < 0 )
         {
             manApplet->formatWarn( rv, this );
-            return;
+            return rv;
         }
 
         pOAEPParam->hashAlg = JS_PKCS11_GetCKMType( strHashAlg.toStdString().c_str() );
@@ -244,6 +245,8 @@ void EncryptDlg::setMechanism( void *pMech )
         pPtr->pParameter = binParam.pVal;
         pPtr->ulParameterLen = binParam.nLen;
     }
+
+    return JSR_OK;
 }
 
 void EncryptDlg::freeMechanism( void *pMech )
@@ -573,6 +576,8 @@ int EncryptDlg::clickInit()
     int rv = -1;
     CK_MECHANISM sMech;
     update_cnt_ = 0;
+
+    memset( &sMech, 0x00, sizeof(sMech));
 
     if( mObjectText->text().isEmpty() )
     {
@@ -1091,9 +1096,16 @@ void EncryptDlg::runFileEncryptThread()
 
 void EncryptDlg::startTask()
 {
-    if( thread_ != nullptr ) delete thread_;
+//    if( thread_ != nullptr ) delete thread_;
+
+    if( thread_ && thread_->isRunning() ) {
+        manApplet->warningBox( tr("Thread task is running"), this );
+        return;
+    }
 
     thread_ = new EncryptThread;
+    connect( thread_, &QThread::finished, thread_, &QObject::deleteLater );
+    connect( thread_, &QThread::finished, this, [this]{ thread_ = nullptr; } );
 
     QString strSrcFile = mSrcFileText->text();
 

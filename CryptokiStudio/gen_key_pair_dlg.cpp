@@ -659,6 +659,15 @@ void GenKeyPairDlg::accept()
         uPubCount++;
     }
 
+    if( mPubDeriveCheck->isChecked() )
+    {
+        sPubTemplate[uPriCount].type = CKA_DERIVE;
+        sPubTemplate[uPriCount].pValue = (mPubDeriveCombo->currentIndex() ? &bTrue : &bFalse );
+        sPubTemplate[uPriCount].ulValueLen = sizeof( CK_BBOOL );
+        uPubCount++;
+    }
+
+
     if( mPubStartDateCheck->isChecked() )
     {
         getQDateToCKDate( mPubStartDateEdit->date(), &sPubStart );

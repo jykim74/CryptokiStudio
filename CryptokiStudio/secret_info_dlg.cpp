@@ -52,7 +52,11 @@ void SecretInfoDlg::initialize()
     rv = pP11->GetAttributeValue2( session_, handle_, CKA_ID, &binID );
 
     rv = pP11->GetAttributeValue2( session_, handle_, CKA_KEY_TYPE, &binKeyType );
-    if( rv == CKR_OK ) memcpy( &nKeyType, binKeyType.pVal, binKeyType.nLen );
+    if( rv == CKR_OK )
+    {
+        if( binKeyType.nLen == sizeof( nKeyType ) )
+            memcpy( &nKeyType, binKeyType.pVal, binKeyType.nLen );
+    }
 
     rv = pP11->GetAttributeValue2( session_, handle_, CKA_VALUE_LEN, &binKeyLen );
     if( rv == CKR_OK ) memcpy( &nKeyLen, binKeyLen.pVal, binKeyLen.nLen );

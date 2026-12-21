@@ -98,11 +98,23 @@ void InitTokenDlg::accept()
         return;
     }
 
+    CK_UTF8CHAR sLabel[32];
+    memset( sLabel, ' ', sizeof(sLabel) );
+
+    QByteArray baLabel = strLabel.toUtf8();
+    if( baLabel.size() > 32 )
+    {
+        manApplet->warningBox( tr("Label must be 32 bytes or less"), this );
+        return;
+    }
+
+    memcpy( sLabel, baLabel.constData(), baLabel.size() );
+
     rv = manApplet->cryptokiAPI()->InitToken(
                 slot_info_.getSlotID(),
                 binPIN.pVal,
                 binPIN.nLen,
-                (CK_UTF8CHAR_PTR)strLabel.toStdString().c_str() );
+                sLabel );
 
     JS_BIN_reset( &binPIN );
 

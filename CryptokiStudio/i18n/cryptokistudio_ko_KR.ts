@@ -1181,17 +1181,17 @@ Copyright (C) 2019 ~ 2020 JongYeob Kim
         <translation>Close All Sessions</translation>
     </message>
     <message>
-        <location filename="../close_session_dlg.cpp" line="106"/>
+        <location filename="../close_session_dlg.cpp" line="94"/>
         <source>CloseSession(%1) succeeded</source>
         <translation>CloseSession(%1) 성공</translation>
     </message>
     <message>
-        <location filename="../close_session_dlg.cpp" line="112"/>
+        <location filename="../close_session_dlg.cpp" line="100"/>
         <source>CloseAllSessions(%1) failed [%2]</source>
         <translation>CloseAllSessions(%1) 실패[%2]</translation>
     </message>
     <message>
-        <location filename="../close_session_dlg.cpp" line="116"/>
+        <location filename="../close_session_dlg.cpp" line="104"/>
         <source>CloseSession(%1) failed [%2]</source>
         <translation>CloseSession(%1) 실패[%2]</translation>
     </message>
@@ -3858,73 +3858,73 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM 관리에서 키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="115"/>
-        <location filename="../decrypt_dlg.cpp" line="126"/>
+        <location filename="../decrypt_dlg.cpp" line="116"/>
         <location filename="../decrypt_dlg.cpp" line="127"/>
-        <location filename="../decrypt_dlg.cpp" line="159"/>
+        <location filename="../decrypt_dlg.cpp" line="128"/>
+        <location filename="../decrypt_dlg.cpp" line="160"/>
         <source>Hex value</source>
         <translation>16진수 값</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="157"/>
+        <location filename="../decrypt_dlg.cpp" line="158"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSM 관리자에서 키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="158"/>
+        <location filename="../decrypt_dlg.cpp" line="159"/>
         <source>ObjectID</source>
         <translation>객체ID</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="360"/>
+        <location filename="../decrypt_dlg.cpp" line="361"/>
         <source>There is no object</source>
         <translation>객체가 없습니다</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="627"/>
+        <location filename="../decrypt_dlg.cpp" line="628"/>
         <source>Select your key</source>
         <translation>키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="645"/>
+        <location filename="../decrypt_dlg.cpp" line="646"/>
         <source>DecryptInit execution failure [%1]</source>
         <translation>DecryptInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="665"/>
+        <location filename="../decrypt_dlg.cpp" line="666"/>
         <source>Enter your data.</source>
         <translation>데이타를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="693"/>
-        <location filename="../decrypt_dlg.cpp" line="981"/>
+        <location filename="../decrypt_dlg.cpp" line="694"/>
+        <location filename="../decrypt_dlg.cpp" line="982"/>
         <source>DecryptUpdate execution failure [%1]</source>
         <translation>DecryptUpdate 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="746"/>
+        <location filename="../decrypt_dlg.cpp" line="747"/>
         <source>DecryptFinal execution failure [%1]</source>
         <translation>DecryptFinal 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="779"/>
+        <location filename="../decrypt_dlg.cpp" line="780"/>
         <source>This feature requires a license.</source>
         <translation>이 기능은 라이센스가 필요합니다.</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="813"/>
-        <location filename="../decrypt_dlg.cpp" line="934"/>
-        <location filename="../decrypt_dlg.cpp" line="1112"/>
+        <location filename="../decrypt_dlg.cpp" line="814"/>
+        <location filename="../decrypt_dlg.cpp" line="935"/>
+        <location filename="../decrypt_dlg.cpp" line="1113"/>
         <source>failed to initialize: %1</source>
         <translation>초기화(Init) 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="842"/>
+        <location filename="../decrypt_dlg.cpp" line="843"/>
         <source>Decrypt execution failure: %1</source>
         <translation>Decrypt 실행 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="856"/>
+        <location filename="../decrypt_dlg.cpp" line="857"/>
         <source>Decrypt execution failure(output): %1</source>
         <translation>Decrypt 실행 실패(출력): %1</translation>
     </message>
@@ -3941,13 +3941,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Decrypt 실행 실패2 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="909"/>
-        <location filename="../decrypt_dlg.cpp" line="1144"/>
+        <location filename="../decrypt_dlg.cpp" line="910"/>
+        <location filename="../decrypt_dlg.cpp" line="1152"/>
         <source>Find destination file</source>
         <translation>대상 파일을 찾으세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="916"/>
+        <location filename="../decrypt_dlg.cpp" line="917"/>
         <source>The destination file(%1) already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
@@ -3961,13 +3961,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">파일에 추가하기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1037"/>
+        <location filename="../decrypt_dlg.cpp" line="1038"/>
         <source>File(%1) save was successful</source>
         <translation>파일(%1) 저장에 성공하였습니다</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="353"/>
-        <location filename="../decrypt_dlg.cpp" line="1065"/>
+        <location filename="../decrypt_dlg.cpp" line="354"/>
+        <location filename="../decrypt_dlg.cpp" line="1066"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>Init 또는 Update 상태에서는 실행 할 수 없습니다</translation>
     </message>
@@ -3976,9 +3976,9 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Digest 초기화 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="819"/>
-        <location filename="../decrypt_dlg.cpp" line="940"/>
-        <location filename="../decrypt_dlg.cpp" line="1118"/>
+        <location filename="../decrypt_dlg.cpp" line="820"/>
+        <location filename="../decrypt_dlg.cpp" line="941"/>
+        <location filename="../decrypt_dlg.cpp" line="1119"/>
         <source>Init execution is required</source>
         <translation>Init 실행이 필요합니다</translation>
     </message>
@@ -3991,23 +3991,28 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Digest 초기화 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="891"/>
-        <location filename="../decrypt_dlg.cpp" line="1136"/>
+        <location filename="../decrypt_dlg.cpp" line="892"/>
+        <location filename="../decrypt_dlg.cpp" line="1144"/>
         <source>Find source file</source>
         <translation>소스 파일을 찾으세요</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="966"/>
+        <location filename="../decrypt_dlg.cpp" line="967"/>
         <source>failed to read file: %1</source>
         <translation>파일 읽기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1002"/>
+        <location filename="../decrypt_dlg.cpp" line="1003"/>
         <source>failed to append file: %1</source>
         <translation>파일에 추가하기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1151"/>
+        <location filename="../decrypt_dlg.cpp" line="1132"/>
+        <source>Thread task is running</source>
+        <translation>쓰레드 작업이 실행 중입니다</translation>
+    </message>
+    <message>
+        <location filename="../decrypt_dlg.cpp" line="1159"/>
         <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
@@ -4684,64 +4689,69 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM 관리에서 키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="123"/>
+        <location filename="../digest_dlg.cpp" line="124"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSM 관리자에서 키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="124"/>
-        <location filename="../digest_dlg.cpp" line="206"/>
+        <location filename="../digest_dlg.cpp" line="125"/>
         <location filename="../digest_dlg.cpp" line="207"/>
+        <location filename="../digest_dlg.cpp" line="208"/>
         <source>Hex value</source>
         <translation>16진수 값</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="298"/>
+        <location filename="../digest_dlg.cpp" line="299"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>Init 또는 Update 상태에서는 실행 할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="336"/>
+        <location filename="../digest_dlg.cpp" line="337"/>
         <source>Select your key</source>
         <translation>키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="352"/>
+        <location filename="../digest_dlg.cpp" line="353"/>
         <source>DigestKey execution failure [%1]</source>
         <translation>DigestKey 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="391"/>
+        <location filename="../digest_dlg.cpp" line="392"/>
         <source>DigestInit execution failure [%1]</source>
         <translation>DigestInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="407"/>
+        <location filename="../digest_dlg.cpp" line="408"/>
         <source>Enter an input value.</source>
         <translation>입력값을 입력하세요.</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="513"/>
+        <location filename="../digest_dlg.cpp" line="514"/>
         <source>Enter an input value</source>
         <translation>입력값을 입력하세요</translation>
+    </message>
+    <message>
+        <location filename="../digest_dlg.cpp" line="752"/>
+        <source>Thread task is running</source>
+        <translation>쓰레드 작업이 실행 중입니다</translation>
     </message>
     <message>
         <source>Enter input value.</source>
         <translation type="vanished">입력값을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="430"/>
-        <location filename="../digest_dlg.cpp" line="646"/>
+        <location filename="../digest_dlg.cpp" line="431"/>
+        <location filename="../digest_dlg.cpp" line="647"/>
         <source>DigestUpdate execution failure [%1]</source>
         <translation>DigestUpdate 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="457"/>
+        <location filename="../digest_dlg.cpp" line="458"/>
         <source>DigestFinal execution failure [%1]</source>
         <translation>DigestFinal 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="493"/>
+        <location filename="../digest_dlg.cpp" line="494"/>
         <source>This feature requires a license.</source>
         <translation>이 기능은 라이센스가 필요합니다.</translation>
     </message>
@@ -4750,14 +4760,14 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">입력값을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="525"/>
-        <location filename="../digest_dlg.cpp" line="609"/>
-        <location filename="../digest_dlg.cpp" line="732"/>
+        <location filename="../digest_dlg.cpp" line="526"/>
+        <location filename="../digest_dlg.cpp" line="610"/>
+        <location filename="../digest_dlg.cpp" line="733"/>
         <source>failed to initialize: %1</source>
         <translation>초기화(Init) 실패: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="639"/>
+        <location filename="../digest_dlg.cpp" line="640"/>
         <source>failed to read file: %1</source>
         <translation>파일 읽기 실패: %1</translation>
     </message>
@@ -4766,14 +4776,14 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Digest 초기화 실패: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="531"/>
-        <location filename="../digest_dlg.cpp" line="615"/>
-        <location filename="../digest_dlg.cpp" line="738"/>
+        <location filename="../digest_dlg.cpp" line="532"/>
+        <location filename="../digest_dlg.cpp" line="616"/>
+        <location filename="../digest_dlg.cpp" line="739"/>
         <source>Init execution is required</source>
         <translation>Init 실행이 필요합니다</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="563"/>
+        <location filename="../digest_dlg.cpp" line="564"/>
         <source>Digest execution failure [%1]</source>
         <translation>Digest 실행 실패 [%1]</translation>
     </message>
@@ -4786,8 +4796,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">파일 읽기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="586"/>
-        <location filename="../digest_dlg.cpp" line="758"/>
+        <location filename="../digest_dlg.cpp" line="587"/>
+        <location filename="../digest_dlg.cpp" line="767"/>
         <source>Find source file</source>
         <translation>소스 파일을 찾으세요</translation>
     </message>
@@ -5407,56 +5417,56 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM 관리에서 키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="119"/>
-        <location filename="../encrypt_dlg.cpp" line="122"/>
+        <location filename="../encrypt_dlg.cpp" line="120"/>
         <location filename="../encrypt_dlg.cpp" line="123"/>
-        <location filename="../encrypt_dlg.cpp" line="156"/>
+        <location filename="../encrypt_dlg.cpp" line="124"/>
+        <location filename="../encrypt_dlg.cpp" line="157"/>
         <source>Hex value</source>
         <translation>16진수 값</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="154"/>
+        <location filename="../encrypt_dlg.cpp" line="155"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSM 관리자에서 키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="155"/>
+        <location filename="../encrypt_dlg.cpp" line="156"/>
         <source>ObjectID</source>
         <translation>객체ID</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="582"/>
+        <location filename="../encrypt_dlg.cpp" line="587"/>
         <source>Select your key</source>
         <translation>키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="598"/>
+        <location filename="../encrypt_dlg.cpp" line="603"/>
         <source>EncryptInit execution failure [%1]</source>
         <translation>EncryptInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="618"/>
+        <location filename="../encrypt_dlg.cpp" line="623"/>
         <source>Enter your data.</source>
         <translation>데이타를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="645"/>
-        <location filename="../encrypt_dlg.cpp" line="928"/>
+        <location filename="../encrypt_dlg.cpp" line="650"/>
+        <location filename="../encrypt_dlg.cpp" line="933"/>
         <source>EncryptUpdate execution failure [%1]</source>
         <translation>EncryptUpdate 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="676"/>
+        <location filename="../encrypt_dlg.cpp" line="681"/>
         <source>EncryptFinal execution failure [%1]</source>
         <translation>EncryptFinal 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="791"/>
+        <location filename="../encrypt_dlg.cpp" line="796"/>
         <source>Encrypt execution failure: %1</source>
         <translation>Encrypt 실행 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="806"/>
+        <location filename="../encrypt_dlg.cpp" line="811"/>
         <source>Encrypt execution failure(output): %1</source>
         <translation>Encrypt 실행 실패(출력): %1</translation>
     </message>
@@ -5469,16 +5479,16 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Digest 초기화 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="760"/>
-        <location filename="../encrypt_dlg.cpp" line="882"/>
-        <location filename="../encrypt_dlg.cpp" line="1078"/>
+        <location filename="../encrypt_dlg.cpp" line="765"/>
+        <location filename="../encrypt_dlg.cpp" line="887"/>
+        <location filename="../encrypt_dlg.cpp" line="1083"/>
         <source>failed to initialize: %1</source>
         <translation>초기화(Init) 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="766"/>
-        <location filename="../encrypt_dlg.cpp" line="888"/>
-        <location filename="../encrypt_dlg.cpp" line="1084"/>
+        <location filename="../encrypt_dlg.cpp" line="771"/>
+        <location filename="../encrypt_dlg.cpp" line="893"/>
+        <location filename="../encrypt_dlg.cpp" line="1089"/>
         <source>Init execution is required</source>
         <translation>Init 실행이 필요합니다</translation>
     </message>
@@ -5491,13 +5501,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Encrypt 실행 실패2 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="857"/>
-        <location filename="../encrypt_dlg.cpp" line="1110"/>
+        <location filename="../encrypt_dlg.cpp" line="862"/>
+        <location filename="../encrypt_dlg.cpp" line="1122"/>
         <source>Find destination file</source>
         <translation>대상 파일을 찾으세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="864"/>
+        <location filename="../encrypt_dlg.cpp" line="869"/>
         <source>The destination file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
@@ -5511,18 +5521,18 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">파일에 추가하기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="982"/>
+        <location filename="../encrypt_dlg.cpp" line="987"/>
         <source>File(%1) save was successful</source>
         <translation>파일(%1) 저장에 성공하였습니다</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1010"/>
-        <location filename="../encrypt_dlg.cpp" line="1050"/>
+        <location filename="../encrypt_dlg.cpp" line="1015"/>
+        <location filename="../encrypt_dlg.cpp" line="1055"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>Init 또는 Update 상태에서는 실행 할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1057"/>
+        <location filename="../encrypt_dlg.cpp" line="1062"/>
         <source>There is no object</source>
         <translation>객체가 없습니다</translation>
     </message>
@@ -5535,23 +5545,28 @@ Do you want to delete the file and continue?</source>
         <translation type="obsolete">Digest 초기화 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="839"/>
-        <location filename="../encrypt_dlg.cpp" line="1102"/>
+        <location filename="../encrypt_dlg.cpp" line="844"/>
+        <location filename="../encrypt_dlg.cpp" line="1114"/>
         <source>Find source file</source>
         <translation>소스 파일을 찾으세요</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="913"/>
+        <location filename="../encrypt_dlg.cpp" line="918"/>
         <source>failed to read file: %1</source>
         <translation>파일 읽기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="949"/>
+        <location filename="../encrypt_dlg.cpp" line="954"/>
         <source>failed to append file: %1</source>
         <translation>파일에 추가하기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1117"/>
+        <location filename="../encrypt_dlg.cpp" line="1102"/>
+        <source>Thread task is running</source>
+        <translation>쓰레드 작업이 실행 중입니다</translation>
+    </message>
+    <message>
+        <location filename="../encrypt_dlg.cpp" line="1129"/>
         <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>대상 파일(%1)이 이미 존재합니다. 삭제 후 계속 하시겠습니까?</translation>
@@ -5562,7 +5577,7 @@ Do you want to delete the file and continue?</source>
         <translation>파일 입력</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="728"/>
+        <location filename="../encrypt_dlg.cpp" line="733"/>
         <source>This feature requires a license.</source>
         <translation>이 기능은 라이센스가 필요합니다.</translation>
     </message>
@@ -6469,33 +6484,33 @@ Do you want to delete the file and continue?</source>
         <translation>DN 값</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="878"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="887"/>
         <source>GenerateKeyPair execution failure [%1]</source>
         <translation>GenerateKeyPair 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="893"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="902"/>
         <source>failed to set SKI_SPKI [%1]</source>
         <translation>SKI SPKI 설정 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="900"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="909"/>
         <source>GenerateKeyPair execution successful</source>
         <translation>GenerateKeyPair 실행 성공</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="981"/>
-        <location filename="../gen_key_pair_dlg.cpp" line="987"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="990"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="996"/>
         <source>All labels are the same</source>
         <translation>모든 라벨이 같습니다</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="1205"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="1214"/>
         <source>Parameter value is required</source>
         <translation>파라미터 값이 필요합니다</translation>
     </message>
     <message>
-        <location filename="../gen_key_pair_dlg.cpp" line="1250"/>
+        <location filename="../gen_key_pair_dlg.cpp" line="1259"/>
         <source>failed to decode DH parameters: %1</source>
         <translation>DH 파라미터 디코딩에 실패 하였습니다: %1</translation>
     </message>
@@ -7328,6 +7343,14 @@ Do you want to delete the file and continue?</source>
         <translation>PFX 가져오기 실패( 인증서:%1 개인키:%2 공개키:%3 ) :%4</translation>
     </message>
     <message>
+        <location filename="../import_pfx_dlg.cpp" line="2357"/>
+        <location filename="../import_pfx_dlg.cpp" line="2502"/>
+        <location filename="../import_pfx_dlg.cpp" line="3148"/>
+        <location filename="../import_pfx_dlg.cpp" line="3302"/>
+        <source>CreateObject failed [%1]</source>
+        <translation>CreateObject 실패 [%1]</translation>
+    </message>
+    <message>
         <source>PFX import failed [%1]</source>
         <translation type="vanished">PFX 가져오기 실패 [%1]</translation>
     </message>
@@ -7343,8 +7366,8 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_pfx_dlg.cpp" line="1738"/>
         <location filename="../import_pfx_dlg.cpp" line="1975"/>
         <location filename="../import_pfx_dlg.cpp" line="2234"/>
-        <location filename="../import_pfx_dlg.cpp" line="2726"/>
-        <location filename="../import_pfx_dlg.cpp" line="3003"/>
+        <location filename="../import_pfx_dlg.cpp" line="2746"/>
+        <location filename="../import_pfx_dlg.cpp" line="3023"/>
         <source>CreateObject execution failure [%1]</source>
         <translation>CreateObject 실행 실패 [%1]</translation>
     </message>
@@ -7806,6 +7829,14 @@ Do you want to delete the file and continue?</source>
         <translation>16진수 값</translation>
     </message>
     <message>
+        <location filename="../import_pri_key_dlg.cpp" line="1977"/>
+        <location filename="../import_pri_key_dlg.cpp" line="2112"/>
+        <location filename="../import_pri_key_dlg.cpp" line="2729"/>
+        <location filename="../import_pri_key_dlg.cpp" line="2870"/>
+        <source>CreateObject failed [%1]</source>
+        <translation>CreateObject 실패 [%1]</translation>
+    </message>
+    <message>
         <source>find a private key</source>
         <translation type="vanished">개인키를 찾으세요</translation>
     </message>
@@ -7849,8 +7880,8 @@ Do you want to delete the file and continue?</source>
         <location filename="../import_pri_key_dlg.cpp" line="1391"/>
         <location filename="../import_pri_key_dlg.cpp" line="1618"/>
         <location filename="../import_pri_key_dlg.cpp" line="1866"/>
-        <location filename="../import_pri_key_dlg.cpp" line="2325"/>
-        <location filename="../import_pri_key_dlg.cpp" line="2592"/>
+        <location filename="../import_pri_key_dlg.cpp" line="2347"/>
+        <location filename="../import_pri_key_dlg.cpp" line="2614"/>
         <source>CreateObject execution failure [%1]</source>
         <translation>CreateObject 실행 실패 [%1]</translation>
     </message>
@@ -8069,7 +8100,12 @@ Do you want to delete the file and continue?</source>
         <translation>PIN과 PIN 확인이 다릅니다</translation>
     </message>
     <message>
-        <location filename="../init_token_dlg.cpp" line="111"/>
+        <location filename="../init_token_dlg.cpp" line="107"/>
+        <source>Label must be 32 bytes or less</source>
+        <translation>라벨은 32바이트 이하여야 합니다</translation>
+    </message>
+    <message>
+        <location filename="../init_token_dlg.cpp" line="123"/>
         <source>InitToken execution failure [%1]</source>
         <translation>InitToken 실행 실패 [%1]</translation>
     </message>
@@ -9916,38 +9952,38 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3554"/>
-        <location filename="../mainwindow.cpp" line="4950"/>
-        <location filename="../mainwindow.cpp" line="5031"/>
-        <location filename="../mainwindow.cpp" line="5098"/>
-        <location filename="../mainwindow.cpp" line="5165"/>
-        <location filename="../mainwindow.cpp" line="5232"/>
+        <location filename="../mainwindow.cpp" line="4963"/>
+        <location filename="../mainwindow.cpp" line="5044"/>
+        <location filename="../mainwindow.cpp" line="5111"/>
+        <location filename="../mainwindow.cpp" line="5178"/>
+        <location filename="../mainwindow.cpp" line="5245"/>
         <source>Handle</source>
         <translation>핸들</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3813"/>
-        <location filename="../mainwindow.cpp" line="3918"/>
-        <location filename="../mainwindow.cpp" line="4024"/>
-        <location filename="../mainwindow.cpp" line="4122"/>
-        <location filename="../mainwindow.cpp" line="4206"/>
-        <location filename="../mainwindow.cpp" line="4950"/>
-        <location filename="../mainwindow.cpp" line="5031"/>
-        <location filename="../mainwindow.cpp" line="5098"/>
-        <location filename="../mainwindow.cpp" line="5165"/>
-        <location filename="../mainwindow.cpp" line="5232"/>
+        <location filename="../mainwindow.cpp" line="3826"/>
+        <location filename="../mainwindow.cpp" line="3931"/>
+        <location filename="../mainwindow.cpp" line="4037"/>
+        <location filename="../mainwindow.cpp" line="4135"/>
+        <location filename="../mainwindow.cpp" line="4219"/>
+        <location filename="../mainwindow.cpp" line="4963"/>
+        <location filename="../mainwindow.cpp" line="5044"/>
+        <location filename="../mainwindow.cpp" line="5111"/>
+        <location filename="../mainwindow.cpp" line="5178"/>
+        <location filename="../mainwindow.cpp" line="5245"/>
         <source>Label</source>
         <translation>라벨</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="3405"/>
-        <location filename="../mainwindow.cpp" line="3813"/>
-        <location filename="../mainwindow.cpp" line="3918"/>
-        <location filename="../mainwindow.cpp" line="4024"/>
-        <location filename="../mainwindow.cpp" line="4122"/>
-        <location filename="../mainwindow.cpp" line="4950"/>
-        <location filename="../mainwindow.cpp" line="5031"/>
-        <location filename="../mainwindow.cpp" line="5098"/>
-        <location filename="../mainwindow.cpp" line="5165"/>
+        <location filename="../mainwindow.cpp" line="3826"/>
+        <location filename="../mainwindow.cpp" line="3931"/>
+        <location filename="../mainwindow.cpp" line="4037"/>
+        <location filename="../mainwindow.cpp" line="4135"/>
+        <location filename="../mainwindow.cpp" line="4963"/>
+        <location filename="../mainwindow.cpp" line="5044"/>
+        <location filename="../mainwindow.cpp" line="5111"/>
+        <location filename="../mainwindow.cpp" line="5178"/>
         <source>ID</source>
         <translation>ID</translation>
     </message>
@@ -10068,27 +10104,27 @@ Do you want to delete the file and continue?</source>
         <translation>개인키 보기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3813"/>
-        <location filename="../mainwindow.cpp" line="4950"/>
+        <location filename="../mainwindow.cpp" line="3826"/>
+        <location filename="../mainwindow.cpp" line="4963"/>
         <source>Subject</source>
         <translation>주체</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3813"/>
-        <location filename="../mainwindow.cpp" line="3918"/>
-        <location filename="../mainwindow.cpp" line="4024"/>
-        <location filename="../mainwindow.cpp" line="4122"/>
-        <location filename="../mainwindow.cpp" line="4206"/>
+        <location filename="../mainwindow.cpp" line="3826"/>
+        <location filename="../mainwindow.cpp" line="3931"/>
+        <location filename="../mainwindow.cpp" line="4037"/>
+        <location filename="../mainwindow.cpp" line="4135"/>
+        <location filename="../mainwindow.cpp" line="4219"/>
         <source>Object</source>
         <translation>대상</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="3918"/>
-        <location filename="../mainwindow.cpp" line="4024"/>
-        <location filename="../mainwindow.cpp" line="4122"/>
-        <location filename="../mainwindow.cpp" line="5031"/>
-        <location filename="../mainwindow.cpp" line="5098"/>
-        <location filename="../mainwindow.cpp" line="5165"/>
+        <location filename="../mainwindow.cpp" line="3931"/>
+        <location filename="../mainwindow.cpp" line="4037"/>
+        <location filename="../mainwindow.cpp" line="4135"/>
+        <location filename="../mainwindow.cpp" line="5044"/>
+        <location filename="../mainwindow.cpp" line="5111"/>
+        <location filename="../mainwindow.cpp" line="5178"/>
         <source>KeyType</source>
         <translation>키 타입</translation>
     </message>
@@ -10226,14 +10262,14 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">라이선스가 변경 되었습니다.적용을 위해 다시 시작 하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4206"/>
-        <location filename="../mainwindow.cpp" line="5232"/>
+        <location filename="../mainwindow.cpp" line="4219"/>
+        <location filename="../mainwindow.cpp" line="5245"/>
         <source>Application</source>
         <translation>어플리케이션</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="4206"/>
-        <location filename="../mainwindow.cpp" line="5232"/>
+        <location filename="../mainwindow.cpp" line="4219"/>
+        <location filename="../mainwindow.cpp" line="5245"/>
         <source>ObjectID</source>
         <translation>객체 ID</translation>
     </message>
@@ -12643,24 +12679,24 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM 관리에서 키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="120"/>
         <location filename="../sign_dlg.cpp" line="121"/>
-        <location filename="../sign_dlg.cpp" line="153"/>
+        <location filename="../sign_dlg.cpp" line="122"/>
+        <location filename="../sign_dlg.cpp" line="154"/>
         <source>Hex value</source>
         <translation>16진수 값</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="151"/>
+        <location filename="../sign_dlg.cpp" line="152"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSM 관리자에서 키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="152"/>
+        <location filename="../sign_dlg.cpp" line="153"/>
         <source>ObjectID</source>
         <translation>객체ID</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="434"/>
+        <location filename="../sign_dlg.cpp" line="435"/>
         <source>Select your key</source>
         <translation>키를 선택하세요</translation>
     </message>
@@ -12673,51 +12709,56 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignInit 실패(%1)</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="447"/>
+        <location filename="../sign_dlg.cpp" line="448"/>
         <source>SignInit execution failure [%1]</source>
         <translation>SignInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="466"/>
-        <location filename="../sign_dlg.cpp" line="568"/>
-        <location filename="../sign_dlg.cpp" line="841"/>
+        <location filename="../sign_dlg.cpp" line="467"/>
+        <location filename="../sign_dlg.cpp" line="569"/>
+        <location filename="../sign_dlg.cpp" line="842"/>
         <source>Please enter your data.</source>
         <translation>데이타를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="484"/>
-        <location filename="../sign_dlg.cpp" line="702"/>
+        <location filename="../sign_dlg.cpp" line="485"/>
+        <location filename="../sign_dlg.cpp" line="703"/>
         <source>SignUpdate execution failure [%1]</source>
         <translation>SignUpdate 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="507"/>
+        <location filename="../sign_dlg.cpp" line="508"/>
         <source>SignFinal execution failure [%1]</source>
         <translation>SignFinal 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="580"/>
-        <location filename="../sign_dlg.cpp" line="666"/>
-        <location filename="../sign_dlg.cpp" line="907"/>
+        <location filename="../sign_dlg.cpp" line="581"/>
+        <location filename="../sign_dlg.cpp" line="667"/>
+        <location filename="../sign_dlg.cpp" line="908"/>
         <source>failed to initialize: %1</source>
         <translation>초기화(Init) 실패: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="586"/>
-        <location filename="../sign_dlg.cpp" line="672"/>
-        <location filename="../sign_dlg.cpp" line="913"/>
+        <location filename="../sign_dlg.cpp" line="587"/>
+        <location filename="../sign_dlg.cpp" line="673"/>
+        <location filename="../sign_dlg.cpp" line="914"/>
         <source>Init execution is required</source>
         <translation>Init 실행이 필요합니다</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="611"/>
+        <location filename="../sign_dlg.cpp" line="612"/>
         <source>Sign execution failure [%1]</source>
         <translation>Sign 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="694"/>
+        <location filename="../sign_dlg.cpp" line="695"/>
         <source>failed to read file: %1</source>
         <translation>파일 읽기 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="927"/>
+        <source>Thread task is running</source>
+        <translation>쓰레드 작업이 실행 중입니다</translation>
     </message>
     <message>
         <source>failed to initialize sign [%1]</source>
@@ -12732,23 +12773,23 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignUpdate 실행 실패: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="748"/>
-        <location filename="../sign_dlg.cpp" line="783"/>
+        <location filename="../sign_dlg.cpp" line="749"/>
+        <location filename="../sign_dlg.cpp" line="784"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>Init 또는 Update 상태에서는 실행 할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="790"/>
+        <location filename="../sign_dlg.cpp" line="791"/>
         <source>There is no object</source>
         <translation>객체가 없습니다</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="825"/>
+        <location filename="../sign_dlg.cpp" line="826"/>
         <source>SignRecoverInit execution failure [%1]</source>
         <translation>SignRecoverInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="863"/>
+        <location filename="../sign_dlg.cpp" line="864"/>
         <source>SignRecover execution failure [%1]</source>
         <translation>SignRecover 실행 실패 [%1]</translation>
     </message>
@@ -12761,8 +12802,8 @@ Do you want to delete the file and continue?</source>
         <translation type="obsolete">Digest 초기화 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="643"/>
-        <location filename="../sign_dlg.cpp" line="931"/>
+        <location filename="../sign_dlg.cpp" line="644"/>
+        <location filename="../sign_dlg.cpp" line="939"/>
         <source>Find source file</source>
         <translation>소스 파일을 찾으세요</translation>
     </message>
@@ -12876,7 +12917,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">서명 초기화 실패:%1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="548"/>
+        <location filename="../sign_dlg.cpp" line="549"/>
         <source>This feature requires a license.</source>
         <translation>이 기능은 라이센스가 필요합니다.</translation>
     </message>
@@ -13550,59 +13591,64 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM 관리에서 키를 선택 하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="122"/>
         <location filename="../verify_dlg.cpp" line="123"/>
-        <location filename="../verify_dlg.cpp" line="158"/>
+        <location filename="../verify_dlg.cpp" line="124"/>
+        <location filename="../verify_dlg.cpp" line="159"/>
         <source>Hex value</source>
         <translation>16진수 값</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="156"/>
+        <location filename="../verify_dlg.cpp" line="157"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSM 관리자에서 키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="157"/>
+        <location filename="../verify_dlg.cpp" line="158"/>
         <source>ObjectID</source>
         <translation>객체ID</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="402"/>
+        <location filename="../verify_dlg.cpp" line="403"/>
         <source>Select your key</source>
         <translation>키를 선택하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="440"/>
+        <location filename="../verify_dlg.cpp" line="441"/>
         <source>VerifyInit execution failure [%1]</source>
         <translation>VerifyInit 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="456"/>
-        <location filename="../verify_dlg.cpp" line="574"/>
+        <location filename="../verify_dlg.cpp" line="457"/>
+        <location filename="../verify_dlg.cpp" line="575"/>
         <source>Please enter your data.</source>
         <translation>데이타를 입력하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="475"/>
+        <location filename="../verify_dlg.cpp" line="476"/>
         <source>VerifyUpdate execution failure [%1]</source>
         <translation>VerifyUpdate 실행 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="491"/>
+        <location filename="../verify_dlg.cpp" line="492"/>
         <source>Please enter a signature.</source>
         <translation>서명값을 입력하세요.</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="594"/>
-        <location filename="../verify_dlg.cpp" line="684"/>
-        <location filename="../verify_dlg.cpp" line="908"/>
+        <location filename="../verify_dlg.cpp" line="595"/>
+        <location filename="../verify_dlg.cpp" line="685"/>
+        <location filename="../verify_dlg.cpp" line="909"/>
         <source>failed to initialize: %1</source>
         <translation>초기화(Init) 실패: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="712"/>
+        <location filename="../verify_dlg.cpp" line="713"/>
         <source>failed to read file: %1</source>
         <translation>파일 읽기 실패: %1</translation>
+    </message>
+    <message>
+        <location filename="../verify_dlg.cpp" line="928"/>
+        <source>Thread task is running</source>
+        <translation>쓰레드 작업이 실행 중입니다</translation>
     </message>
     <message>
         <source>Enter signature.</source>
@@ -13613,35 +13659,35 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">서명값을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="510"/>
-        <location filename="../verify_dlg.cpp" line="629"/>
-        <location filename="../verify_dlg.cpp" line="868"/>
+        <location filename="../verify_dlg.cpp" line="511"/>
+        <location filename="../verify_dlg.cpp" line="630"/>
+        <location filename="../verify_dlg.cpp" line="869"/>
         <source>Signature value is incorrect [%1]</source>
         <translation>서명값이 맞지 않습니다 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="515"/>
-        <location filename="../verify_dlg.cpp" line="634"/>
-        <location filename="../verify_dlg.cpp" line="874"/>
+        <location filename="../verify_dlg.cpp" line="516"/>
+        <location filename="../verify_dlg.cpp" line="635"/>
+        <location filename="../verify_dlg.cpp" line="875"/>
         <source>Signature value is correct</source>
         <translation>서명값이 맞습니다</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="554"/>
+        <location filename="../verify_dlg.cpp" line="555"/>
         <source>This feature requires a license.</source>
         <translation>이 기능은 라이센스가 필요합니다.</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="582"/>
-        <location filename="../verify_dlg.cpp" line="673"/>
-        <location filename="../verify_dlg.cpp" line="857"/>
+        <location filename="../verify_dlg.cpp" line="583"/>
+        <location filename="../verify_dlg.cpp" line="674"/>
+        <location filename="../verify_dlg.cpp" line="858"/>
         <source>Please enter signature.</source>
         <translation>서명값을 입력하세요</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="600"/>
-        <location filename="../verify_dlg.cpp" line="690"/>
-        <location filename="../verify_dlg.cpp" line="914"/>
+        <location filename="../verify_dlg.cpp" line="601"/>
+        <location filename="../verify_dlg.cpp" line="691"/>
+        <location filename="../verify_dlg.cpp" line="915"/>
         <source>Init execution is required</source>
         <translation>Init 실행이 필요합니다</translation>
     </message>
@@ -13654,23 +13700,23 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">파일 읽기 실패: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="720"/>
+        <location filename="../verify_dlg.cpp" line="721"/>
         <source>VerifyUpdate execution failure: %1</source>
         <translation>VerifyUpdate 실행 실패: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="766"/>
-        <location filename="../verify_dlg.cpp" line="801"/>
+        <location filename="../verify_dlg.cpp" line="767"/>
+        <location filename="../verify_dlg.cpp" line="802"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>Init 또는 Update 상태에서는 실행 할 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="808"/>
+        <location filename="../verify_dlg.cpp" line="809"/>
         <source>There is no object</source>
         <translation>객체가 없습니다</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="842"/>
+        <location filename="../verify_dlg.cpp" line="843"/>
         <source>VerifyRecoverInit execution failure [%1]</source>
         <translation>VerifyRecoverInit 실행 실패 [%1]</translation>
     </message>
@@ -13683,8 +13729,8 @@ Do you want to delete the file and continue?</source>
         <translation type="obsolete">Digest 초기화 실패 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="654"/>
-        <location filename="../verify_dlg.cpp" line="932"/>
+        <location filename="../verify_dlg.cpp" line="655"/>
+        <location filename="../verify_dlg.cpp" line="940"/>
         <source>Find source file</source>
         <translation>소스 파일을 찾으세요</translation>
     </message>

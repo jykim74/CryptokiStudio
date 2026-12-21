@@ -84,7 +84,7 @@ void EditAttributeDlg::labelChanged( int index )
 {
     int ret = 0;
     QVariant objVal = mLabelCombo->itemData( index );
-    QString strHandle = QString("%1").arg( objVal.toInt() );
+    QString strHandle = QString("%1").arg( objVal.toULongLong() );
 
     BIN binVal = {0,0};
     CK_KEY_TYPE nKeyType = -1;

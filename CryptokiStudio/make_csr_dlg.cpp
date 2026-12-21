@@ -413,7 +413,7 @@ void MakeCSRDlg::changePriLabel( int index )
 {
     QVariant objVal = mPriLabelCombo->itemData( index );
 
-    QString strHandle = QString("%1").arg( objVal.toInt() );
+    QString strHandle = QString("%1").arg( objVal.toULongLong() );
 
     mPriObjectText->setText( strHandle );
 
@@ -424,7 +424,7 @@ void MakeCSRDlg::changePubLabel( int index )
 {
     QVariant objVal = mPubLabelCombo->itemData( index );
 
-    QString strHandle = QString("%1").arg( objVal.toInt() );
+    QString strHandle = QString("%1").arg( objVal.toULongLong() );
 
     mPubObjectText->setText( strHandle );
 }

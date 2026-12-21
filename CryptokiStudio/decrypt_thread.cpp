@@ -124,11 +124,9 @@ void DecryptThread::run()
     fclose( fp );
 
 end :
-    if( nReadSize == fileSize )
-    {
-        emit taskFinished();
-    }
+    if( fp ) fclose( fp );
 
     JS_BIN_reset( &binPart );
     JS_BIN_reset( &binDst );
+    emit taskFinished();
 }

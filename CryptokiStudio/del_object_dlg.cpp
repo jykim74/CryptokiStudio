@@ -251,7 +251,7 @@ void DelObjectDlg::labelChanged( int index )
 
     QVariant objVal = mLabelCombo->itemData( index );
 
-    QString strHandle = QString("%1").arg( objVal.toInt() );
+    QString strHandle = QString("%1").arg( objVal.toULongLong() );
 
     mObjectText->setText( strHandle );
 }

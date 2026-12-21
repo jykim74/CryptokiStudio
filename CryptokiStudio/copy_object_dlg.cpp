@@ -315,7 +315,7 @@ void CopyObjectDlg::readSrcLabels( CK_OBJECT_CLASS objClass )
     if( iKeyCnt > 0 )
     {
         QVariant objVal = mSrcLabelCombo->itemData(0);
-        QString strObject = QString("%1").arg( objVal.toInt() );
+        QString strObject = QString("%1").arg( objVal.toULongLong() );
 
         mSrcObjectText->setText( strObject );
     }

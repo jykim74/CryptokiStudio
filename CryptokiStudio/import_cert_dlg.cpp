@@ -195,7 +195,7 @@ void ImportCertDlg::accept()
         if( mSubjectTypeCombo->currentText() == "Text" )
             JS_PKI_getDERFromDN( strSubject.toStdString().c_str(), &binSubject );
         else
-            JS_BIN_decodeHex( strSubject.toStdString().c_str(), &binSubject );
+            getBINFromString( &binSubject, DATA_HEX, strSubject );
     }
 
     CK_ATTRIBUTE sTemplate[MAX_TEMP_COUNT];

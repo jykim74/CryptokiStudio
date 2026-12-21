@@ -3597,9 +3597,14 @@ void MainWindow::showObjectsInfoList(int index)
 
         ret = manApplet->cryptokiAPI()->GetAttributeValue2( hSession, hObjects[i], attrType, &binVal );
 
-        long uVal = 0;
-        memcpy( &uVal, binVal.pVal, binVal.nLen );
-        strVal = JS_PKCS11_GetCKOName( uVal );
+        CK_ULONG uVal = 0;
+
+        if( binVal.nLen == sizeof( CK_ULONG ) )
+        {
+            memcpy( &uVal, binVal.pVal, binVal.nLen );
+            strVal = JS_PKCS11_GetCKOName( uVal );
+        }
+
         JS_BIN_reset( &binVal );
 
         QTableWidgetItem *item = new QTableWidgetItem( strVal );
@@ -3652,15 +3657,23 @@ void MainWindow::showAttribute( int nValType, CK_ATTRIBUTE_TYPE uAttribute, CK_O
         }
         else if( nValType == ATTR_VAL_KEY_NAME )
         {
-            long uVal = 0;
-            memcpy( &uVal, binVal.pVal, binVal.nLen );
-            strMsg = JS_PKCS11_GetCKKName( uVal );
+            CK_ULONG uVal = 0;
+
+            if( binVal.nLen == sizeof(CK_ULONG) )
+            {
+                memcpy( &uVal, binVal.pVal, binVal.nLen );
+                strMsg = JS_PKCS11_GetCKKName( uVal );
+            }
         }
         else if( nValType == ATTR_VAL_LEN )
         {
-            long uLen = 0;
-            memcpy( &uLen, binVal.pVal, sizeof(uLen));
-            strMsg = QString("%1").arg( uLen );
+            CK_ULONG uLen = 0;
+
+            if( binVal.nLen == sizeof(CK_ULONG))
+            {
+                memcpy( &uLen, binVal.pVal, binVal.nLen );
+                strMsg = QString("%1").arg( uLen );
+            }
         }
         else if( nValType == ATTR_VAL_DATE )
         {

@@ -116,6 +116,8 @@ int CryptokiAPI::Initialize( void *pReserved )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL ) return CKR_LIBRARY_LOAD_FAILED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Initialize( pReserved );
     ms = timer.elapsed();
@@ -136,6 +138,9 @@ int CryptokiAPI::Finalize( void *pReserved )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Finalize( pReserved );
     ms = timer.elapsed();
@@ -155,6 +160,9 @@ int CryptokiAPI::GetSlotList( CK_BBOOL bVal, CK_SLOT_ID_PTR pSlotList, CK_ULONG_
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetSlotList( bVal, pSlotList, pSlotCnt );
@@ -206,6 +214,9 @@ int CryptokiAPI::GetInfo( CK_INFO_PTR pInfo )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     strIn = QString( "C_GetInfo( INFO_PTR = @0x%1 )").arg((quintptr) pInfo );
 
     timer.start();
@@ -234,6 +245,9 @@ int CryptokiAPI::GetSlotInfo( CK_SLOT_ID slotID, CK_SLOT_INFO_PTR pSlotInfo )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetSlotInfo( slotID, pSlotInfo );
     ms = timer.elapsed();
@@ -261,6 +275,9 @@ int CryptokiAPI::GetTokenInfo( CK_SLOT_ID slotID, CK_TOKEN_INFO_PTR pTokenInfo )
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetTokenInfo( slotID, pTokenInfo );
@@ -303,6 +320,9 @@ int CryptokiAPI::GetMechanismList( CK_SLOT_ID slotID, CK_MECHANISM_TYPE_PTR pMec
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetMechanismList( slotID, pMechList, puMechCount );
     ms = timer.elapsed();
@@ -336,6 +356,9 @@ int CryptokiAPI::GetMechanismInfo( CK_SLOT_ID slotID, CK_MECHANISM_TYPE iMechTyp
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetMechanismInfo( slotID, iMechType, pInfo );
     ms = timer.elapsed();
@@ -364,6 +387,9 @@ int CryptokiAPI::GetSessionInfo( CK_SESSION_HANDLE hSession, CK_SESSION_INFO_PTR
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetSessionInfo( hSession, pSessionInfo );
     ms = timer.elapsed();
@@ -391,6 +417,9 @@ int CryptokiAPI::FindObjectsInit( CK_SESSION_HANDLE hSession, CK_ATTRIBUTE_PTR p
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_FindObjectsInit( hSession, pTemplate, uCount );
     ms = timer.elapsed();
@@ -417,6 +446,9 @@ int CryptokiAPI::FindObjects( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE_PTR p
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_FindObjects( hSession, phObject, uMaxObjCount, puObjCount );
@@ -450,6 +482,9 @@ int CryptokiAPI::FindObjectsFinal( CK_SESSION_HANDLE hSession )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_FindObjectsFinal( hSession );
     ms = timer.elapsed();
@@ -473,6 +508,9 @@ int CryptokiAPI::GetObjectSize( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hOb
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetObjectSize( hSession, hObject, puSize );
@@ -498,6 +536,9 @@ int CryptokiAPI::GetAttributeValue( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetAttributeValue( hSession, hObject, pAttribute, uAttributeCnt );
@@ -649,6 +690,9 @@ int CryptokiAPI::SetAttributeValue( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SetAttributeValue( hSession, hObject, pAttribute, uAttributeCnt );
     ms = timer.elapsed();
@@ -692,6 +736,9 @@ int CryptokiAPI::OpenSession( CK_SLOT_ID slotID, CK_FLAGS flags, CK_VOID_PTR pAp
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_OpenSession( slotID, flags, pApplication, Notify, phSession );
     ms = timer.elapsed();
@@ -717,6 +764,9 @@ int CryptokiAPI::CloseSession( CK_SESSION_HANDLE hSession )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_CloseSession( hSession );
     ms = timer.elapsed();
@@ -740,6 +790,9 @@ int CryptokiAPI::CloseAllSession( CK_SLOT_ID slotID )
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_CloseAllSessions( slotID );
@@ -765,12 +818,15 @@ int CryptokiAPI::Login( CK_SESSION_HANDLE hSession, CK_USER_TYPE userType, CK_UT
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Login( hSession, userType, pPin, ulPinLen );
     ms = timer.elapsed();
 
-    strIn = QString( "C_Login( SESSION_HANDLE = %1, USER_TYPE = %2, Pin = %3, PinLen = %4 )" )
-                .arg( hSession).arg( userType ).arg( (char *)pPin ).arg( ulPinLen );
+    strIn = QString( "C_Login( SESSION_HANDLE = %1, USER_TYPE = %2, PinLen = %3 )" )
+                .arg( hSession).arg( userType ).arg( ulPinLen );
     manApplet->dlog( strIn );
 
     logResult( "C_Login", rv, ms );
@@ -789,6 +845,9 @@ int CryptokiAPI::Logout( CK_SESSION_HANDLE hSession )
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Logout( hSession );
@@ -821,6 +880,8 @@ int CryptokiAPI::GenerateKeyPair(
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL ) return CKR_LIBRARY_LOAD_FAILED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GenerateKeyPair( hSession, pMechanism, pPubTemplate, ulPubTemplateCnt, pPriTemplate, ulPriTemplateCnt, phPubKey, phPriKey );
@@ -862,6 +923,9 @@ int CryptokiAPI::GenerateKey(
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GenerateKey( hSession, pMechanism, pTemplate, ulTemplateCnt, phKey );
     ms = timer.elapsed();
@@ -894,6 +958,9 @@ int CryptokiAPI::CreateObject(
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_CreateObject( hSession, pTemplate, ulTemplateCnt, phObject );
     ms = timer.elapsed();
@@ -921,6 +988,9 @@ int CryptokiAPI::DestroyObject( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hOb
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DestroyObject( hSession, hObject );
     ms = timer.elapsed();
@@ -944,6 +1014,9 @@ int CryptokiAPI::CopyObject( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hObjec
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_CopyObject( hSession, hObject, pTemplate, ulCount, phNewObject );
@@ -972,6 +1045,9 @@ int CryptokiAPI::DigestInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR pMecha
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DigestInit( hSession, pMechanism );
     ms = timer.elapsed();
@@ -995,6 +1071,9 @@ int CryptokiAPI::DigestUpdate( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pPart, CK
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DigestUpdate( hSession, pPart, ulPartLen );
@@ -1023,6 +1102,9 @@ int CryptokiAPI::DigestKey( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hKey )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DigestKey( hSession, hKey );
     ms = timer.elapsed();
@@ -1049,6 +1131,9 @@ int CryptokiAPI::DigestFinal( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pDigest, C
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DigestFinal( hSession, pDigest, pulDigestLen );
@@ -1079,6 +1164,9 @@ int CryptokiAPI::Digest( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pData, CK_ULONG
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Digest( hSession, pData, ulDataLen, pDigest, pulDigestLen );
@@ -1111,6 +1199,9 @@ int CryptokiAPI::SignInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR pMechani
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SignInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1135,6 +1226,9 @@ int CryptokiAPI::SignUpdate( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pPart, CK_U
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SignUpdate( hSession, pPart, ulPartLen );
@@ -1163,6 +1257,9 @@ int CryptokiAPI::SignFinal( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pSign, CK_UL
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SignFinal( hSession, pSign, pulSignLen );
@@ -1193,6 +1290,9 @@ int CryptokiAPI::Sign( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pData, CK_ULONG u
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Sign( hSession, pData, ulDataLen, pSign, pulSignLen );
     ms = timer.elapsed();
@@ -1222,6 +1322,9 @@ int CryptokiAPI::SignRecoverInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR p
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SignRecoverInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1246,6 +1349,9 @@ int CryptokiAPI::SignRecover( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pData, CK_
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SignRecover( hSession, pData, ulDataLen, pSign, pulSignLen );
@@ -1276,6 +1382,9 @@ int CryptokiAPI::VerifyInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR pMecha
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_VerifyInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1300,6 +1409,9 @@ int CryptokiAPI::VerifyUpdate( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pPart, CK
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_VerifyUpdate( hSession, pPart, ulPartLen );
@@ -1328,6 +1440,9 @@ int CryptokiAPI::VerifyFinal( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pSign, CK_
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_VerifyFinal( hSession, pSign, ulSignLen );
     ms = timer.elapsed();
@@ -1352,6 +1467,9 @@ int CryptokiAPI::Verify( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pData, CK_ULONG
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Verify( hSession, pData, ulDataLen, pSign, ulSignLen );
@@ -1378,6 +1496,9 @@ int CryptokiAPI::VerifyRecoverInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_VerifyRecoverInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1402,6 +1523,9 @@ int CryptokiAPI::VerifyRecover( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pSign, C
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_VerifyRecover( hSession, pSign, ulSignLen, pData, pulDataLen );
@@ -1432,6 +1556,9 @@ int CryptokiAPI::EncryptInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR pMech
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_EncryptInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1456,6 +1583,9 @@ int CryptokiAPI::EncryptUpdate( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pPart, C
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_EncryptUpdate( hSession, pPart, ulPartLen, pEncPart, pulEncPartLen );
@@ -1489,6 +1619,9 @@ int CryptokiAPI::EncryptFinal( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pLastEncP
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_EncryptFinal( hSession, pLastEncPart, pulLastEncPartLen );
     ms = timer.elapsed();
@@ -1517,6 +1650,9 @@ int CryptokiAPI::Encrypt( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pData, CK_ULON
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Encrypt( hSession, pData, ulDataLen, pEncData, pulEncDataLen );
@@ -1548,6 +1684,9 @@ int CryptokiAPI::DecryptInit( CK_SESSION_HANDLE hSession, CK_MECHANISM_PTR pMech
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DecryptInit( hSession, pMechanism, hKey );
     ms = timer.elapsed();
@@ -1572,6 +1711,9 @@ int CryptokiAPI::DecryptUpdate( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pEncPart
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DecryptUpdate( hSession, pEncPart, ulEncPartLen, pPart, pulPartLen );
@@ -1605,6 +1747,9 @@ int CryptokiAPI::DecryptFinal( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pLastPart
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DecryptFinal( hSession, pLastPart, pulLastPartLen );
     ms = timer.elapsed();
@@ -1634,6 +1779,9 @@ int CryptokiAPI::Decrypt( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pEncData, CK_U
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_Decrypt( hSession, pEncData, ulEncDataLen, pData, pulDataLen );
@@ -1665,6 +1813,9 @@ int CryptokiAPI::InitPIN( CK_SESSION_HANDLE hSession, CK_UTF8CHAR_PTR pPin, CK_U
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_InitPIN( hSession, pPin, ulPinLen );
     ms = timer.elapsed();
@@ -1690,6 +1841,9 @@ int CryptokiAPI::SetPIN( CK_SESSION_HANDLE hSession, CK_UTF8CHAR_PTR pOldPin, CK
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SetPIN( hSession, pOldPin, ulOldLen, pNewPin, ulNewLen );
     ms = timer.elapsed();
@@ -1714,6 +1868,9 @@ int CryptokiAPI::InitToken( CK_SLOT_ID slotID, CK_UTF8CHAR_PTR pPin, CK_ULONG ul
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_InitToken( slotID, pPin, ulPinLen, pLabel );
@@ -1743,6 +1900,9 @@ int CryptokiAPI::SeedRandom( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pSeed, CK_U
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SeedRandom( hSession, pSeed, ulSeedLen );
     ms = timer.elapsed();
@@ -1767,6 +1927,9 @@ int CryptokiAPI::GenerateRandom( CK_SESSION_HANDLE hSession, CK_BYTE_PTR pRandom
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GenerateRandom( hSession, pRandomData, ulRandomLen );
@@ -1798,6 +1961,9 @@ int CryptokiAPI::GetOperationState( CK_SESSION_HANDLE hSession,
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetOperationState( hSession, pOperationState, pulOperationStateLen );
     ms = timer.elapsed();
@@ -1826,6 +1992,9 @@ int CryptokiAPI::SetOperationState( CK_SESSION_HANDLE hSession,
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_SetOperationState( hSession, pOperationState, ulOperationStateLen, hEncryptionKey, hAuthenticationKey );
@@ -1859,6 +2028,9 @@ int CryptokiAPI::DeriveKey( CK_SESSION_HANDLE hSession,
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_DeriveKey( hSession, pMechanism, hBaseKey, pTemplate, ulTemplateCnt, phKey );
     ms = timer.elapsed();
@@ -1890,6 +2062,9 @@ int CryptokiAPI::WrapKey( CK_SESSION_HANDLE hSession,
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_WrapKey( hSession, pMechanism, hWrappingKey, hKey, pWrappedKey, pulWrappedKeyLen );
@@ -1924,6 +2099,9 @@ int CryptokiAPI::UnwrapKey( CK_SESSION_HANDLE hSession,
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_UnwrapKey( hSession, pMechanism, hUnwrappingKey, pWrappedKey, ulWrappedKeyLen, pTemplate, ulTemplateCnt, phKey );
     ms = timer.elapsed();
@@ -1951,6 +2129,9 @@ int CryptokiAPI::WaitForSlotEvent( CK_FLAGS uFlags, CK_SLOT_ID_PTR pSlot, CK_VOI
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_WaitForSlotEvent( uFlags, pSlot, pReserved );
     ms = timer.elapsed();
@@ -1976,6 +2157,9 @@ int CryptokiAPI::GetFunctionStatus( CK_SESSION_HANDLE hSession )
     QElapsedTimer timer;
     QString strIn;
 
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
+
     timer.start();
     rv = p11_ctx_->p11FuncList->C_GetFunctionStatus( hSession );
     ms = timer.elapsed();
@@ -1999,6 +2183,9 @@ int CryptokiAPI::CancelFunction( CK_SESSION_HANDLE hSession )
     qint64 ms = 0;
     QElapsedTimer timer;
     QString strIn;
+
+    if( p11_ctx_ == NULL || p11_ctx_->p11FuncList == NULL )
+        return CKR_CRYPTOKI_NOT_INITIALIZED;
 
     timer.start();
     rv = p11_ctx_->p11FuncList->C_CancelFunction( hSession );

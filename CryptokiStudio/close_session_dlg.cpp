@@ -87,21 +87,9 @@ void CloseSessionDlg::accept()
 
     if( rv == CKR_OK )
     {
-        if( all_ )
-        {
-            for( int i=0; i < slot_infos.size(); i++ )
-            {
-                SlotInfo tmpInfo = slot_infos.at(i);
-                tmpInfo.setSessionHandle(-1);
-                tmpInfo.setLogin(false);
-                slot_infos.replace( i, tmpInfo );
-            }
-        }
-        else {
-            slot_info_.setSessionHandle(-1);
-            slot_info_.setLogin( false );
-            slot_infos.replace( slot_index_, slot_info_ );
-        }
+        slot_info_.setSessionHandle(-1);
+        slot_info_.setLogin( false );
+        slot_infos.replace( slot_index_, slot_info_ );
 
         manApplet->messageBox( tr("CloseSession(%1) succeeded").arg(strType), this );
         QDialog::accept();

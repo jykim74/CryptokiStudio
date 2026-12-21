@@ -403,6 +403,7 @@ void FindObjectDlg::clickFindObjects()
     BIN binPubKeyInfo = {0,0};
 
     QString strKeyType;
+    CK_KEY_TYPE keyType = -1;
 
     if( keyClass == CKO_SECRET_KEY || keyClass == CKO_PRIVATE_KEY || keyClass == CKO_PUBLIC_KEY )
     {
@@ -410,7 +411,7 @@ void FindObjectDlg::clickFindObjects()
 
         if( strKeyType.length() > 1 )
         {
-            CK_KEY_TYPE keyType = JS_PKCS11_GetCKKType( strKeyType.toStdString().c_str() );
+            keyType = JS_PKCS11_GetCKKType( strKeyType.toStdString().c_str() );
             sTemplate[uCount].type = CKA_KEY_TYPE;
             sTemplate[uCount].pValue = &keyType;
             sTemplate[uCount].ulValueLen = sizeof(keyType);

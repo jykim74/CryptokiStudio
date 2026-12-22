@@ -58,6 +58,8 @@ void VerifyThread::run()
 
     while( nLeft > 0 )
     {
+        if( isInterruptionRequested() ) break;
+
         if( nLeft < nPartSize )
             nPartSize = nLeft;
 
@@ -88,10 +90,6 @@ void VerifyThread::run()
     fclose( fp );
 
 end :
-    if( nReadSize == fileSize )
-    {
-        emit taskFinished();
-    }
-
     JS_BIN_reset( &binPart );
+    emit taskFinished();
 }

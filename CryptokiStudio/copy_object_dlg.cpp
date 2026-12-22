@@ -161,7 +161,7 @@ void CopyObjectDlg::accept()
 
     QString strSrcObject = mSrcObjectText->text();
 
-    if( strSrcObject.toInt() <= 0  )
+    if( strSrcObject.toLong() <= 0  )
     {
         QMessageBox::warning( this, "Copy Object", tr("The source object handle was not found.") );
         return;

@@ -64,6 +64,8 @@ void EncryptThread::run()
 
     while( nLeft > 0 )
     {
+        if( isInterruptionRequested() ) break;
+
         unsigned char *pDecPart = NULL;
         long uDecPartLen = 0;
 

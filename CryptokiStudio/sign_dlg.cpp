@@ -59,10 +59,16 @@ SignDlg::SignDlg(QWidget *parent) :
 SignDlg::~SignDlg()
 {
 //    if( thread_ ) delete thread_;
-    if( thread_ ) thread_->deleteLater();
-
     if( status_type_ == STATUS_INIT || status_type_ == STATUS_UPDATE )
         resetFinal();
+
+    if( thread_ )
+    {
+        thread_->requestInterruption();   // run() 루프에서 isInterruptionRequested() 확인
+        thread_->wait();
+        delete thread_;
+        thread_ = nullptr;
+    }
 }
 
 void SignDlg::dragEnterEvent(QDragEnterEvent *event)

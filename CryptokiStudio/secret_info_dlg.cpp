@@ -59,7 +59,8 @@ void SecretInfoDlg::initialize()
     }
 
     rv = pP11->GetAttributeValue2( session_, handle_, CKA_VALUE_LEN, &binKeyLen );
-    if( rv == CKR_OK ) memcpy( &nKeyLen, binKeyLen.pVal, binKeyLen.nLen );
+    if( rv == CKR_OK && binKeyLen.nLen == sizeof(nKeyLen) )
+        memcpy( &nKeyLen, binKeyLen.pVal, binKeyLen.nLen );
 
     rv = pP11->GetAttributeValue2( session_, handle_, CKA_VALUE, &binVal );
     if( rv == CKR_OK )

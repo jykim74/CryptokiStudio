@@ -1395,10 +1395,7 @@ int GenKeyPairDlg::setSKI_SPKI( long hSession, int nKeyType, long hPri, long hPu
         rv = cryptoAPI->GetAttributeValue2( hSession, hPub, CKA_EC_POINT, &binVal );
         if( rv != 0 ) goto end;
 
-        JS_BIN_set( &binKey, binVal.pVal + 3, binVal.nLen - 3 ); // 04+Len(1byte)+04 건너팀
-        JS_BIN_set( &binPubX, &binKey.pVal[0], binKey.nLen/2 );
-        JS_BIN_set( &binPubY, &binKey.pVal[binKey.nLen/2], binKey.nLen/2 );
-
+        rv = JS_PKCS11_getECPointValue( &binVal, &binPubX, &binPubY );
 
         JS_BIN_encodeHex( &binPubX, &pPubX );
         JS_BIN_encodeHex( &binPubY, &pPubY );

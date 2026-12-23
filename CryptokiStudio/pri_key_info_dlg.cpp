@@ -560,10 +560,18 @@ void PriKeyInfoDlg::setECCKey( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hKey
         ret = pAPI->GetAttributeValue2( hSession, hKey, CKA_EC_POINT, &binVal );
         if( ret == CKR_OK )
         {
-            int nPubLen = (binVal.nLen - 3) / 2;
-            mECC_PubXText->setPlainText( getHexString( &binVal.pVal[3], nPubLen));
-            mECC_PubYText->setPlainText( getHexString( &binVal.pVal[3 + nPubLen], nPubLen));
+            BIN binPubX = {0,0};
+            BIN binPubY = {0,0};
 
+            ret = JS_PKCS11_getECPointValue( &binVal, &binPubX, &binPubY );
+            if( ret == JSR_OK )
+            {
+                mECC_PubXText->setPlainText( getHexString( &binPubX ));
+                mECC_PubYText->setPlainText( getHexString( &binPubY ));
+            }
+
+            JS_BIN_reset( &binPubX );
+            JS_BIN_reset( &binPubY );
             JS_BIN_reset( &binVal );
         }
         else

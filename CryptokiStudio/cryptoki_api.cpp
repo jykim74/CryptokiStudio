@@ -2428,9 +2428,18 @@ int CryptokiAPI::getECCKeyVal( CK_SESSION_HANDLE hSession, CK_OBJECT_HANDLE hObj
         ret = GetAttributeValue2( hSession, hObj, CKA_EC_POINT, &binVal );
         if( ret == CKR_OK )
         {
-            int nPubLen = ( binVal.nLen - 3 ) / 2;
-            pECVal->pPubX = JS_strdup( getHexString( &binVal.pVal[3], nPubLen).toStdString().c_str() );
-            pECVal->pPubY = JS_strdup( getHexString( &binVal.pVal[3+nPubLen], nPubLen).toStdString().c_str() );
+            BIN binPubX = {0,0};
+            BIN binPubY = {0,0};
+
+            ret = JS_PKCS11_getECPointValue( &binVal, &binPubX, &binPubY );
+            if( ret == JSR_OK )
+            {
+                pECVal->pPubX = JS_strdup( getHexString( &binPubX ).toStdString().c_str() );
+                pECVal->pPubY = JS_strdup( getHexString( &binPubY ).toStdString().c_str() );
+            }
+
+            JS_BIN_reset( &binPubX );
+            JS_BIN_reset( &binPubY );
         }
 
         JS_BIN_reset( &binVal );

@@ -51,7 +51,9 @@ int getECPublicKey( CryptokiAPI *pAPI, long hSession, long hObject, BIN *pPubKey
     char sTextOID[1024];
     QString strHexX;
     QString strHexY;
-    int nPubLen = 0;
+
+    BIN binPubX = {0,0};
+    BIN binPubY = {0,0};
 
     memset( &sECKey, 0x00, sizeof(sECKey));
 
@@ -61,10 +63,11 @@ int getECPublicKey( CryptokiAPI *pAPI, long hSession, long hObject, BIN *pPubKey
     ret = pAPI->GetAttributeValue2( hSession, hObject, CKA_EC_POINT, &binPoint );
     if( ret != CKR_OK ) goto end;
 
-    nPubLen = (binPoint.nLen - 3) / 2;
+    ret = JS_PKCS11_getECPointValue( &binPoint, &binPubX, &binPubY );
+    if( ret != CKR_OK ) goto end;
 
-    strHexX = getHexString( &binPoint.pVal[3], nPubLen );
-    strHexY = getHexString( &binPoint.pVal[3+nPubLen], nPubLen );
+    strHexX = getHexString( &binPubX );
+    strHexY = getHexString( &binPubY );
 
     JS_PKI_getStringFromOID( &binParam, sTextOID );
 
@@ -76,6 +79,8 @@ end :
     JS_BIN_reset( &binParam );
     JS_BIN_reset( &binPoint );
     JS_PKI_resetECKeyVal( &sECKey );
+    JS_BIN_reset( &binPubX );
+    JS_BIN_reset( &binPubY );
 
     return ret;
 }

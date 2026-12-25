@@ -62,7 +62,21 @@ const QString GetSystemID()
     return strID;
 }
 
+int GetLCNPubKey( BIN *pPubKey )
+{
+    int nType = -1;
+    if( pPubKey == NULL ) return JSR_ERR;
 
+    const QString strPath = ":/lcn/ECDSA_P256_pub.pem";
+    QFile file( strPath );
+
+    if( !file.open(QIODevice::ReadOnly) )
+        return JSR_ERR2;
+
+    QByteArray data = file.readAll();
+    JS_BIN_decodePEM( data.data(), &nType, pPubKey );
+    return CKR_OK;
+}
 
 void getQDateToCKDate( const QDate date, CK_DATE *pCKDate )
 {

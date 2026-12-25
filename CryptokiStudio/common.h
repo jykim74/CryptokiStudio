@@ -231,7 +231,7 @@ static const int kToolDefault = ACT_TOOL_TYPE_NAME;
 static const int kHelpDefault = ACT_HELP_CLEAR_LOG | ACT_HELP_HALT_LOG | ACT_HELP_ABOUT;
 
 const QString GetSystemID();
-
+int GetLCNPubKey( BIN *pPubKey );
 
 
 void getQDateToCKDate( const QDate date, CK_DATE *pCKDate );

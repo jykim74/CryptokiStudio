@@ -80,18 +80,20 @@ void LCNInfoDlg::initialize()
 {
     int ret = 0;
     mUpdateBtn->hide();
+    BIN binPubKey = {0,0};
 
-    JS_LICENSE_INFO sLicenseInfo = manApplet->LicenseInfo();
+    JS_LICENSE sLicense = manApplet->License();
     QString strEmail = manApplet->settingsMgr()->getEmail();
     SID_ = GetSystemID();
+    GetLCNPubKey( &binPubKey );
 
     mEmailText->setText( strEmail );
 
-    if( sLicenseInfo.nVersion > 0 )
+    if( sLicense.sInfo.nVersion > 0 )
     {
-        mCurEmailText->setText( sLicenseInfo.sUser );
-        QDateTime issueTime = QDateTime::fromTime_t( JS_LCN_getUnixTimeFromUTC( sLicenseInfo.sIssued ) );
-        QDateTime expireTime = QDateTime::fromTime_t( JS_LCN_getUnixTimeFromUTC( sLicenseInfo.sExpire ) );
+        mCurEmailText->setText( sLicense.sInfo.sUser );
+        QDateTime issueTime = QDateTime::fromTime_t( JS_LCN_getUnixTimeFromUTC( sLicense.sInfo.sIssued ) );
+        QDateTime expireTime = QDateTime::fromTime_t( JS_LCN_getUnixTimeFromUTC( sLicense.sInfo.sExpire ) );
 
         mCurIssueDateText->setText( issueTime.toString( "yyyy-MM-dd HH:mm:ss") );
         mCurExpireDateText->setText( expireTime.toString( "yyyy-MM-dd HH:mm:ss") );
@@ -103,7 +105,7 @@ void LCNInfoDlg::initialize()
 
     if( manApplet->isLicense() )
     {
-        ret = JS_LCN_IsValid( &sLicenseInfo, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
+        ret = JS_LCN_isLicenseValid( &sLicense, &binPubKey, strEmail.toStdString().c_str(), JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
         if( ret == JSR_VALID )
         {
             mCurGroup->setEnabled( true );
@@ -126,9 +128,9 @@ void LCNInfoDlg::initialize()
         QString strMsg = tr( "This is %1 edition" ).arg( manApplet->getBrandMode() );
         QString strAppend;
 
-        if( sLicenseInfo.nVersion > 0 )
+        if( sLicense.sInfo.nVersion > 0 )
         {
-            time_t exp_t = JS_LCN_getUnixTimeFromUTC( sLicenseInfo.sExpire );
+            time_t exp_t = JS_LCN_getUnixTimeFromUTC( sLicense.sInfo.sExpire );
             QDateTime expDate;
             expDate.setTime_t( exp_t );
             expDate.toString( "yyyy-MM-dd");
@@ -153,6 +155,7 @@ void LCNInfoDlg::initialize()
     mUpdateBtn->setEnabled( mCurGroup->isEnabled() );
     tabWidget->setCurrentIndex(0);
     mCloseBtn->setDefault( true );
+    JS_BIN_reset( &binPubKey );
 }
 
 void LCNInfoDlg::settingsLCN( const QString strUser, const BIN *pLCN )
@@ -543,10 +546,11 @@ void LCNInfoDlg::clickGet()
 {
     int ret = 0;
     BIN binLCN = {0,0};
-    JS_LICENSE_INFO sInfo;
+    BIN binPubKey = {0,0};
+    JS_LICENSE sNewLicense;
     QString strErr;
 
-    memset( &sInfo, 0x00, sizeof(sInfo));
+    memset( &sNewLicense, 0x00, sizeof(sNewLicense));
 
     if( mUseFileCheck->isChecked() )
     {
@@ -588,9 +592,7 @@ void LCNInfoDlg::clickGet()
         }
     }
 
-    memset( &sInfo, 0x00, sizeof(sInfo));
-
-    ret = JS_LCN_ParseBIN( &binLCN, &sInfo );
+    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &sNewLicense );
     if( ret != 0 )
     {
         strErr = tr( "failed to parse license [%1]").arg( ret );
@@ -599,7 +601,9 @@ void LCNInfoDlg::clickGet()
         goto end;
     }
 
-    ret = JS_LCN_IsValid( &sInfo, sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
+    GetLCNPubKey( &binPubKey );
+
+    ret = JS_LCN_isLicenseValid( &sNewLicense, &binPubKey, sNewLicense.sInfo.sUser, JS_APP_NAME_CRYPTOKI_STUDIO, SID_.toStdString().c_str(), time(NULL) );
     if( ret != JSR_VALID )
     {
         strErr = tr("The license is invalid [%1]").arg(ret);
@@ -612,9 +616,9 @@ void LCNInfoDlg::clickGet()
 
     if( manApplet->isLicense() )
     {
-        JS_LICENSE_INFO sLicenseInfo = manApplet->LicenseInfo();
+        JS_LICENSE sLicense = manApplet->License();
 
-        if( memcmp( sLicenseInfo.sExpire, sInfo.sExpire, sizeof(sLicenseInfo.sExpire) ) > 0 )
+        if( memcmp( sLicense.sInfo.sExpire, sNewLicense.sInfo.sExpire, sizeof(sLicense.sInfo.sExpire) ) > 0 )
         {
             strErr = tr( "Your current license has a longer usage period." );
             manApplet->elog( strErr );
@@ -624,12 +628,14 @@ void LCNInfoDlg::clickGet()
         }
     }
 
-    settingsLCN( QString( sInfo.sUser ), &binLCN );
+    settingsLCN( QString( sNewLicense.sInfo.sUser ), &binLCN );
 
     ret = 0;
 
 end :
     JS_BIN_reset( &binLCN );
+    JS_BIN_reset( &binPubKey );
+    JS_LCN_resetLicense( &sNewLicense );
 
     if( ret == 0 )
     {
@@ -647,12 +653,9 @@ void LCNInfoDlg::clickFree()
     int ret = 0;
     BIN binLCN = {0,0};
 
-    JS_LICENSE_INFO sInfo;
     QString strErr;
 
     QString strEmail = mEmailText->text();
-
-    memset( &sInfo, 0x00, sizeof(sInfo));
 
     if( strEmail.length() <= 0 )
     {
@@ -693,13 +696,13 @@ void LCNInfoDlg::clickUpdate()
     BIN binLCN = {0,0};
     BIN binEncLCN = {0,0};
     BIN binNewLCN = {0,0};
-    JS_LICENSE_INFO sInfo;
+    JS_LICENSE sNewLicense;
     QString strErr;
 
     QString strEmail = manApplet->settingsMgr()->getEmail();
     QString strLicense = manApplet->settingsMgr()->getLicense();
 
-    memset( &sInfo, 0x00, sizeof(sInfo));
+    memset( &sNewLicense, 0x00, sizeof(sNewLicense));
 
     if( strLicense.length() <= 0 )
     {
@@ -710,9 +713,9 @@ void LCNInfoDlg::clickUpdate()
     JS_BIN_decodeHex( strLicense.toStdString().c_str(), &binEncLCN );
     if( binEncLCN.nLen > 0 ) JS_LCN_dec( strEmail.toStdString().c_str(), &binEncLCN, &binLCN );
 
-    if( JS_LCN_ParseBIN( &binLCN, &sInfo ) == 0 )
+    if( JS_LCN_decodeJSON( (const char *)binLCN.pVal, &sNewLicense ) == 0 )
     {
-        ret = updateLCN( sInfo.sUser, sInfo.sAuthKey, &binNewLCN, strErr );
+        ret = updateLCN( sNewLicense.sInfo.sUser, sNewLicense.sInfo.sAuthKey, &binNewLCN, strErr );
         if( ret != 0 )
         {
             strErr = tr( "Failed to renew license %1: %2").arg( ret ).arg( strErr );
@@ -722,9 +725,9 @@ void LCNInfoDlg::clickUpdate()
 
         if( manApplet->isLicense() )
         {
-            JS_LICENSE_INFO sLicenseInfo = manApplet->LicenseInfo();
+            JS_LICENSE sLicense = manApplet->License();
 
-            if( memcmp( sLicenseInfo.sExpire, sInfo.sExpire, sizeof(sLicenseInfo.sExpire) ) > 0 )
+            if( memcmp( sLicense.sInfo.sExpire, sNewLicense.sInfo.sExpire, sizeof(sLicense.sInfo.sExpire) ) > 0 )
             {
                 strErr = tr( "Your current license has a longer usage period." );
                 manApplet->warnLog( strErr, this );
@@ -733,7 +736,7 @@ void LCNInfoDlg::clickUpdate()
             }
         }
 
-        settingsLCN( QString( sInfo.sUser ), &binNewLCN );
+        settingsLCN( QString( sNewLicense.sInfo.sUser ), &binNewLCN );
         ret = 0;
     }
     else

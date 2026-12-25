@@ -28,7 +28,7 @@ public:
 
     void start();
     int checkLicense();
-    JS_LICENSE_INFO& LicenseInfo() { return license_info_; };
+    JS_LICENSE& License() { return license_; };
 
     MainWindow* mainWindow() { return main_win_; };
     MechMgr* mechMgr() { return mech_mgr_; };
@@ -92,7 +92,7 @@ private:
     MechMgr* mech_mgr_;
 
     bool is_license_;
-    JS_LICENSE_INFO license_info_;
+    JS_LICENSE license_;
     QString cmd_;
     CryptokiAPI     *cryptoki_api_;
     QString cur_file_;

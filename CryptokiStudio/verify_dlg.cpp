@@ -970,11 +970,6 @@ void VerifyDlg::onTaskFinished()
     manApplet->log("Task finished");
 
     clickFinal();
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void VerifyDlg::onTaskUpdate( qint64 nUpdate )

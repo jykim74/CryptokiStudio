@@ -1177,11 +1177,6 @@ void EncryptDlg::onTaskFinished()
     QString strInfo = QString("LastModified Time: %1").arg( cTime.toString( "yyyy-MM-dd HH:mm:ss" ));
     mDstFileSizeText->setText( getShowFileSize( fileSize ));
     mDstFileInfoText->setText( strInfo );
-
-    thread_->quit();
-    thread_->wait();
-    thread_->deleteLater();
-    thread_ = nullptr;
 }
 
 void EncryptDlg::onTaskUpdate( qint64 nUpdate )

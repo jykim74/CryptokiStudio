@@ -3400,63 +3400,63 @@
         <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="116"/>
-        <location filename="../decrypt_dlg.cpp" line="127"/>
-        <location filename="../decrypt_dlg.cpp" line="128"/>
-        <location filename="../decrypt_dlg.cpp" line="160"/>
+        <location filename="../decrypt_dlg.cpp" line="123"/>
+        <location filename="../decrypt_dlg.cpp" line="134"/>
+        <location filename="../decrypt_dlg.cpp" line="135"/>
+        <location filename="../decrypt_dlg.cpp" line="167"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="158"/>
+        <location filename="../decrypt_dlg.cpp" line="165"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="159"/>
+        <location filename="../decrypt_dlg.cpp" line="166"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="361"/>
+        <location filename="../decrypt_dlg.cpp" line="368"/>
         <source>There is no object</source>
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="628"/>
+        <location filename="../decrypt_dlg.cpp" line="635"/>
         <source>Select your key</source>
         <translation>鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="646"/>
+        <location filename="../decrypt_dlg.cpp" line="653"/>
         <source>DecryptInit execution failure [%1]</source>
         <translation>DecryptInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="666"/>
+        <location filename="../decrypt_dlg.cpp" line="673"/>
         <source>Enter your data.</source>
         <translation>データを入力してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="694"/>
-        <location filename="../decrypt_dlg.cpp" line="982"/>
+        <location filename="../decrypt_dlg.cpp" line="701"/>
+        <location filename="../decrypt_dlg.cpp" line="989"/>
         <source>DecryptUpdate execution failure [%1]</source>
         <translation>DecryptUpdate実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="747"/>
+        <location filename="../decrypt_dlg.cpp" line="754"/>
         <source>DecryptFinal execution failure [%1]</source>
         <translation>DecryptFinal実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="780"/>
+        <location filename="../decrypt_dlg.cpp" line="787"/>
         <source>This feature requires a license.</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="814"/>
-        <location filename="../decrypt_dlg.cpp" line="935"/>
-        <location filename="../decrypt_dlg.cpp" line="1113"/>
+        <location filename="../decrypt_dlg.cpp" line="821"/>
+        <location filename="../decrypt_dlg.cpp" line="942"/>
+        <location filename="../decrypt_dlg.cpp" line="1120"/>
         <source>failed to initialize: %1</source>
         <translation>初期化(Init)失敗: %1</translation>
     </message>
@@ -3473,13 +3473,13 @@
         <translation type="vanished">Decrypt実行失敗2 [%1]</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="910"/>
-        <location filename="../decrypt_dlg.cpp" line="1152"/>
+        <location filename="../decrypt_dlg.cpp" line="917"/>
+        <location filename="../decrypt_dlg.cpp" line="1159"/>
         <source>Find destination file</source>
         <translation>対象ファイルを参照してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="917"/>
+        <location filename="../decrypt_dlg.cpp" line="924"/>
         <source>The destination file(%1) already exists.
 Do you want to delete the file and continue?</source>
         <translation>対象ファイル(%1)は既に存在します。削除して続行しますか?</translation>
@@ -3493,56 +3493,56 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ファイルへの追記失敗: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1038"/>
+        <location filename="../decrypt_dlg.cpp" line="1045"/>
         <source>File(%1) save was successful</source>
         <translation>ファイル(%1)の保存に成功しました</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="354"/>
-        <location filename="../decrypt_dlg.cpp" line="1066"/>
+        <location filename="../decrypt_dlg.cpp" line="361"/>
+        <location filename="../decrypt_dlg.cpp" line="1073"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>InitまたはUpdate状態では実行できません</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="820"/>
-        <location filename="../decrypt_dlg.cpp" line="941"/>
-        <location filename="../decrypt_dlg.cpp" line="1119"/>
+        <location filename="../decrypt_dlg.cpp" line="827"/>
+        <location filename="../decrypt_dlg.cpp" line="948"/>
+        <location filename="../decrypt_dlg.cpp" line="1126"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="843"/>
+        <location filename="../decrypt_dlg.cpp" line="850"/>
         <source>Decrypt execution failure: %1</source>
         <translation>Decrypt実行失敗: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="857"/>
+        <location filename="../decrypt_dlg.cpp" line="864"/>
         <source>Decrypt execution failure(output): %1</source>
         <translation>Decrypt実行失敗(出力): %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="892"/>
-        <location filename="../decrypt_dlg.cpp" line="1144"/>
+        <location filename="../decrypt_dlg.cpp" line="899"/>
+        <location filename="../decrypt_dlg.cpp" line="1151"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="967"/>
+        <location filename="../decrypt_dlg.cpp" line="974"/>
         <source>failed to read file: %1</source>
         <translation>ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1003"/>
+        <location filename="../decrypt_dlg.cpp" line="1010"/>
         <source>failed to append file: %1</source>
         <translation>ファイルへの追記失敗: %1</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1132"/>
+        <location filename="../decrypt_dlg.cpp" line="1139"/>
         <source>Thread task is running</source>
         <translation>スレッド処理を実行中です</translation>
     </message>
     <message>
-        <location filename="../decrypt_dlg.cpp" line="1159"/>
+        <location filename="../decrypt_dlg.cpp" line="1166"/>
         <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>対象ファイル(%1)は既に存在します。削除して続行しますか?</translation>
@@ -4099,34 +4099,34 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="125"/>
-        <location filename="../digest_dlg.cpp" line="207"/>
-        <location filename="../digest_dlg.cpp" line="208"/>
+        <location filename="../digest_dlg.cpp" line="132"/>
+        <location filename="../digest_dlg.cpp" line="214"/>
+        <location filename="../digest_dlg.cpp" line="215"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="299"/>
+        <location filename="../digest_dlg.cpp" line="306"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>InitまたはUpdate状態では実行できません</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="337"/>
+        <location filename="../digest_dlg.cpp" line="344"/>
         <source>Select your key</source>
         <translation>鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="353"/>
+        <location filename="../digest_dlg.cpp" line="360"/>
         <source>DigestKey execution failure [%1]</source>
         <translation>DigestKey実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="392"/>
+        <location filename="../digest_dlg.cpp" line="399"/>
         <source>DigestInit execution failure [%1]</source>
         <translation>DigestInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="752"/>
+        <location filename="../digest_dlg.cpp" line="759"/>
         <source>Thread task is running</source>
         <translation>スレッド処理を実行中です</translation>
     </message>
@@ -4135,18 +4135,18 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">入力値を入力してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="431"/>
-        <location filename="../digest_dlg.cpp" line="647"/>
+        <location filename="../digest_dlg.cpp" line="438"/>
+        <location filename="../digest_dlg.cpp" line="654"/>
         <source>DigestUpdate execution failure [%1]</source>
         <translation>DigestUpdate実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="458"/>
+        <location filename="../digest_dlg.cpp" line="465"/>
         <source>DigestFinal execution failure [%1]</source>
         <translation>DigestFinal実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="494"/>
+        <location filename="../digest_dlg.cpp" line="501"/>
         <source>This feature requires a license.</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
@@ -4155,41 +4155,41 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">入力値を入力してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="526"/>
-        <location filename="../digest_dlg.cpp" line="610"/>
-        <location filename="../digest_dlg.cpp" line="733"/>
+        <location filename="../digest_dlg.cpp" line="533"/>
+        <location filename="../digest_dlg.cpp" line="617"/>
+        <location filename="../digest_dlg.cpp" line="740"/>
         <source>failed to initialize: %1</source>
         <translation>初期化(Init)失敗: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="640"/>
+        <location filename="../digest_dlg.cpp" line="647"/>
         <source>failed to read file: %1</source>
         <translation>ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="532"/>
-        <location filename="../digest_dlg.cpp" line="616"/>
-        <location filename="../digest_dlg.cpp" line="739"/>
+        <location filename="../digest_dlg.cpp" line="539"/>
+        <location filename="../digest_dlg.cpp" line="623"/>
+        <location filename="../digest_dlg.cpp" line="746"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="124"/>
+        <location filename="../digest_dlg.cpp" line="131"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="408"/>
+        <location filename="../digest_dlg.cpp" line="415"/>
         <source>Enter an input value.</source>
         <translation>入力値を入力してください。</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="514"/>
+        <location filename="../digest_dlg.cpp" line="521"/>
         <source>Enter an input value</source>
         <translation>入力値を入力してください</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="564"/>
+        <location filename="../digest_dlg.cpp" line="571"/>
         <source>Digest execution failure [%1]</source>
         <translation>Digest実行失敗 [%1]</translation>
     </message>
@@ -4198,8 +4198,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../digest_dlg.cpp" line="587"/>
-        <location filename="../digest_dlg.cpp" line="767"/>
+        <location filename="../digest_dlg.cpp" line="594"/>
+        <location filename="../digest_dlg.cpp" line="774"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
     </message>
@@ -4714,46 +4714,46 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="120"/>
-        <location filename="../encrypt_dlg.cpp" line="123"/>
-        <location filename="../encrypt_dlg.cpp" line="124"/>
-        <location filename="../encrypt_dlg.cpp" line="157"/>
+        <location filename="../encrypt_dlg.cpp" line="127"/>
+        <location filename="../encrypt_dlg.cpp" line="130"/>
+        <location filename="../encrypt_dlg.cpp" line="131"/>
+        <location filename="../encrypt_dlg.cpp" line="164"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="155"/>
+        <location filename="../encrypt_dlg.cpp" line="162"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="156"/>
+        <location filename="../encrypt_dlg.cpp" line="163"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="587"/>
+        <location filename="../encrypt_dlg.cpp" line="594"/>
         <source>Select your key</source>
         <translation>鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="603"/>
+        <location filename="../encrypt_dlg.cpp" line="610"/>
         <source>EncryptInit execution failure [%1]</source>
         <translation>EncryptInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="623"/>
+        <location filename="../encrypt_dlg.cpp" line="630"/>
         <source>Enter your data.</source>
         <translation>データを入力してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="650"/>
-        <location filename="../encrypt_dlg.cpp" line="933"/>
+        <location filename="../encrypt_dlg.cpp" line="657"/>
+        <location filename="../encrypt_dlg.cpp" line="940"/>
         <source>EncryptUpdate execution failure [%1]</source>
         <translation>EncryptUpdate実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="681"/>
+        <location filename="../encrypt_dlg.cpp" line="688"/>
         <source>EncryptFinal execution failure [%1]</source>
         <translation>EncryptFinal実行失敗 [%1]</translation>
     </message>
@@ -4762,16 +4762,16 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">データを入力してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="765"/>
-        <location filename="../encrypt_dlg.cpp" line="887"/>
-        <location filename="../encrypt_dlg.cpp" line="1083"/>
+        <location filename="../encrypt_dlg.cpp" line="772"/>
+        <location filename="../encrypt_dlg.cpp" line="894"/>
+        <location filename="../encrypt_dlg.cpp" line="1090"/>
         <source>failed to initialize: %1</source>
         <translation>初期化(Init)失敗: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="771"/>
-        <location filename="../encrypt_dlg.cpp" line="893"/>
-        <location filename="../encrypt_dlg.cpp" line="1089"/>
+        <location filename="../encrypt_dlg.cpp" line="778"/>
+        <location filename="../encrypt_dlg.cpp" line="900"/>
+        <location filename="../encrypt_dlg.cpp" line="1096"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
     </message>
@@ -4784,13 +4784,13 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">Encrypt実行失敗2 [%1]</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="862"/>
-        <location filename="../encrypt_dlg.cpp" line="1122"/>
+        <location filename="../encrypt_dlg.cpp" line="869"/>
+        <location filename="../encrypt_dlg.cpp" line="1129"/>
         <source>Find destination file</source>
         <translation>対象ファイルを参照してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="869"/>
+        <location filename="../encrypt_dlg.cpp" line="876"/>
         <source>The destination file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>対象ファイル(%1)は既に存在します。削除して続行しますか?</translation>
@@ -4804,54 +4804,54 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ファイルへの追記失敗: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="987"/>
+        <location filename="../encrypt_dlg.cpp" line="994"/>
         <source>File(%1) save was successful</source>
         <translation>ファイル(%1)の保存に成功しました</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1015"/>
-        <location filename="../encrypt_dlg.cpp" line="1055"/>
+        <location filename="../encrypt_dlg.cpp" line="1022"/>
+        <location filename="../encrypt_dlg.cpp" line="1062"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>InitまたはUpdate状態では実行できません</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1062"/>
+        <location filename="../encrypt_dlg.cpp" line="1069"/>
         <source>There is no object</source>
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="844"/>
-        <location filename="../encrypt_dlg.cpp" line="1114"/>
+        <location filename="../encrypt_dlg.cpp" line="851"/>
+        <location filename="../encrypt_dlg.cpp" line="1121"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="796"/>
+        <location filename="../encrypt_dlg.cpp" line="803"/>
         <source>Encrypt execution failure: %1</source>
         <translation>Encrypt実行失敗: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="811"/>
+        <location filename="../encrypt_dlg.cpp" line="818"/>
         <source>Encrypt execution failure(output): %1</source>
         <translation>Encrypt実行失敗(出力): %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="918"/>
+        <location filename="../encrypt_dlg.cpp" line="925"/>
         <source>failed to read file: %1</source>
         <translation>ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="954"/>
+        <location filename="../encrypt_dlg.cpp" line="961"/>
         <source>failed to append file: %1</source>
         <translation>ファイルへの追記失敗: %1</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1102"/>
+        <location filename="../encrypt_dlg.cpp" line="1109"/>
         <source>Thread task is running</source>
         <translation>スレッド処理を実行中です</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="1129"/>
+        <location filename="../encrypt_dlg.cpp" line="1136"/>
         <source>The target file [%1] already exists.
 Do you want to delete the file and continue?</source>
         <translation>対象ファイル(%1)は既に存在します。削除して続行しますか?</translation>
@@ -4862,7 +4862,7 @@ Do you want to delete the file and continue?</source>
         <translation>ファイル入力</translation>
     </message>
     <message>
-        <location filename="../encrypt_dlg.cpp" line="733"/>
+        <location filename="../encrypt_dlg.cpp" line="740"/>
         <source>This feature requires a license.</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
@@ -7149,7 +7149,7 @@ Do you want to delete the file and continue?</source>
     </message>
     <message>
         <location filename="../lcn_info_dlg.ui" line="424"/>
-        <location filename="../lcn_info_dlg.cpp" line="782"/>
+        <location filename="../lcn_info_dlg.cpp" line="785"/>
         <source>Get</source>
         <translation>インポート</translation>
     </message>
@@ -7199,12 +7199,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">CryptokiManはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="569"/>
+        <location filename="../lcn_info_dlg.cpp" line="573"/>
         <source>Please enter an email</source>
         <translation>メールアドレスを入力してください</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="576"/>
+        <location filename="../lcn_info_dlg.cpp" line="580"/>
         <source>Please enter a license key</source>
         <translation>ライセンスキーを入力してください</translation>
     </message>
@@ -7221,7 +7221,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">CryptokiManはライセンスのないバージョンです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="135"/>
+        <location filename="../lcn_info_dlg.cpp" line="137"/>
         <source>[Expired:%1]</source>
         <translation>[有効期限 : %1]</translation>
     </message>
@@ -7230,12 +7230,12 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">[ライセンスなし]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="229"/>
+        <location filename="../lcn_info_dlg.cpp" line="232"/>
         <source>Notice: </source>
         <translation>お知らせ:</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="596"/>
+        <location filename="../lcn_info_dlg.cpp" line="598"/>
         <source>failed to parse license [%1]</source>
         <translation>ライセンスのパース失敗 [%1]</translation>
     </message>
@@ -7244,70 +7244,70 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ライセンスが無効です [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="121"/>
-        <location filename="../lcn_info_dlg.cpp" line="126"/>
+        <location filename="../lcn_info_dlg.cpp" line="123"/>
+        <location filename="../lcn_info_dlg.cpp" line="128"/>
         <source>This is %1 edition</source>
         <translation>%1エディションです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="584"/>
+        <location filename="../lcn_info_dlg.cpp" line="588"/>
         <source>Failed to get license %1: %2</source>
         <translation>ライセンスの取得失敗 %1: %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="605"/>
+        <location filename="../lcn_info_dlg.cpp" line="609"/>
         <source>The license is invalid [%1]</source>
         <translation>無効なライセンスです [%1]</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="619"/>
-        <location filename="../lcn_info_dlg.cpp" line="729"/>
+        <location filename="../lcn_info_dlg.cpp" line="623"/>
+        <location filename="../lcn_info_dlg.cpp" line="732"/>
         <source>Your current license has a longer usage period.</source>
         <translation>現在のライセンスの方が期間の長いライセンスです</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="638"/>
-        <location filename="../lcn_info_dlg.cpp" line="752"/>
+        <location filename="../lcn_info_dlg.cpp" line="644"/>
+        <location filename="../lcn_info_dlg.cpp" line="755"/>
         <source>The license has changed. Restart now to apply it?</source>
         <translation>ライセンスが変更されました。適用するために再起動しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="659"/>
+        <location filename="../lcn_info_dlg.cpp" line="662"/>
         <source>An email address is required to issue a free license.</source>
         <translation>無料ライセンスの発行にはメールアドレスが必要です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="664"/>
+        <location filename="../lcn_info_dlg.cpp" line="667"/>
         <source>Would you like to request a free license?</source>
         <translation>無料ライセンスを要求しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="670"/>
+        <location filename="../lcn_info_dlg.cpp" line="673"/>
         <source>Failed to get free license %1: %2</source>
         <translation>無料ライセンスの取得失敗 %1: %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="706"/>
+        <location filename="../lcn_info_dlg.cpp" line="709"/>
         <source>No license is currently installed.</source>
         <translation>現在インストールされているライセンスはありません。</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="718"/>
+        <location filename="../lcn_info_dlg.cpp" line="721"/>
         <source>Failed to renew license %1: %2</source>
         <translation>ライセンスの更新失敗 %1: %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="742"/>
+        <location filename="../lcn_info_dlg.cpp" line="745"/>
         <source>The license is invalid : %1</source>
         <translation>無効なライセンスです : %1</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="761"/>
+        <location filename="../lcn_info_dlg.cpp" line="764"/>
         <source>Do you want to remove invalid license information?</source>
         <translation>無効なライセンス情報を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="768"/>
+        <location filename="../lcn_info_dlg.cpp" line="771"/>
         <source>Invalid license settings have been removed.</source>
         <translation>無効なライセンス設定を削除しました。</translation>
     </message>
@@ -7320,7 +7320,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">無料ライセンス取得失敗 %1 : %2</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="683"/>
+        <location filename="../lcn_info_dlg.cpp" line="686"/>
         <source>A free license has been issued. Restart to apply it?</source>
         <translation>無料ライセンスが発行されました。再起動しますか?</translation>
     </message>
@@ -7329,7 +7329,7 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">現在ライセンスがありません</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="778"/>
+        <location filename="../lcn_info_dlg.cpp" line="781"/>
         <source>Find</source>
         <translation>参照</translation>
     </message>
@@ -7374,8 +7374,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">CryptokiManはライセンス版です</translation>
     </message>
     <message>
-        <location filename="../lcn_info_dlg.cpp" line="467"/>
-        <location filename="../lcn_info_dlg.cpp" line="563"/>
+        <location filename="../lcn_info_dlg.cpp" line="470"/>
+        <location filename="../lcn_info_dlg.cpp" line="567"/>
         <source>This service is not yet supported.</source>
         <translation>まだサポートしていないサービスです</translation>
     </message>
@@ -9148,34 +9148,34 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ライセンスが無効です: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="313"/>
+        <location filename="../man_applet.cpp" line="317"/>
         <source>There is an invalid format character: %1</source>
         <translation>不正な文字形式があります: %1</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="360"/>
-        <location filename="../man_applet.cpp" line="375"/>
+        <location filename="../man_applet.cpp" line="364"/>
+        <location filename="../man_applet.cpp" line="379"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="385"/>
-        <location filename="../man_applet.cpp" line="399"/>
-        <location filename="../man_applet.cpp" line="415"/>
-        <location filename="../man_applet.cpp" line="439"/>
+        <location filename="../man_applet.cpp" line="389"/>
+        <location filename="../man_applet.cpp" line="403"/>
+        <location filename="../man_applet.cpp" line="419"/>
+        <location filename="../man_applet.cpp" line="443"/>
         <source>Yes</source>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="386"/>
-        <location filename="../man_applet.cpp" line="416"/>
-        <location filename="../man_applet.cpp" line="440"/>
+        <location filename="../man_applet.cpp" line="390"/>
+        <location filename="../man_applet.cpp" line="420"/>
+        <location filename="../man_applet.cpp" line="444"/>
         <source>No</source>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="400"/>
-        <location filename="../man_applet.cpp" line="417"/>
+        <location filename="../man_applet.cpp" line="404"/>
+        <location filename="../man_applet.cpp" line="421"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
@@ -9968,8 +9968,8 @@ Do you want to delete the file and continue?</source>
     <name>PriKeyInfoDlg</name>
     <message>
         <location filename="../pri_key_info_dlg.ui" line="14"/>
-        <location filename="../pri_key_info_dlg.cpp" line="1083"/>
-        <location filename="../pri_key_info_dlg.cpp" line="1234"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1091"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1242"/>
         <source>View Private Key</source>
         <translation>秘密鍵表示</translation>
     </message>
@@ -10152,28 +10152,28 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">公開鍵は無効です</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="978"/>
+        <location filename="../pri_key_info_dlg.cpp" line="986"/>
         <source>The public key is valid</source>
         <translation>公開鍵は有効です</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="980"/>
+        <location filename="../pri_key_info_dlg.cpp" line="988"/>
         <source>The public key is invalid</source>
         <translation>公開鍵は無効です</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1146"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1154"/>
         <source>Private key algorithm(%1) is not supported</source>
         <translation>(%1) 秘密鍵アルゴリズムはサポートしていません</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1301"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1309"/>
         <source>Private key algorithm(%1) not supported</source>
         <translation>(%1) 秘密鍵アルゴリズムはサポートしていません</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1158"/>
-        <location filename="../pri_key_info_dlg.cpp" line="1323"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1166"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1331"/>
         <source>View Public Key</source>
         <translation>公開鍵表示</translation>
     </message>
@@ -10182,8 +10182,8 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">公開鍵情報</translation>
     </message>
     <message>
-        <location filename="../pri_key_info_dlg.cpp" line="1217"/>
-        <location filename="../pri_key_info_dlg.cpp" line="1386"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1225"/>
+        <location filename="../pri_key_info_dlg.cpp" line="1394"/>
         <source>Public key algorithm(%1) not supported</source>
         <translation>(%1) 公開鍵アルゴリズムはサポートしていません</translation>
     </message>
@@ -10199,110 +10199,110 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">証明書ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="461"/>
+        <location filename="../man_applet.cpp" line="465"/>
         <source>CRL Files</source>
         <translation>CRLファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="466"/>
+        <location filename="../man_applet.cpp" line="470"/>
         <source>CSR Files</source>
         <translation>CSRファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="531"/>
+        <location filename="../man_applet.cpp" line="535"/>
         <source>PrivateKey Files</source>
         <translation>秘密鍵ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="477"/>
+        <location filename="../man_applet.cpp" line="481"/>
         <source>DLL Files</source>
         <translation>DLLファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="456"/>
+        <location filename="../man_applet.cpp" line="460"/>
         <source>Certificate Files</source>
         <translation>証明書ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="471"/>
+        <location filename="../man_applet.cpp" line="475"/>
         <source>Private Key Files</source>
         <translation>秘密鍵ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="480"/>
+        <location filename="../man_applet.cpp" line="484"/>
         <source>SO Files</source>
         <translation>SOファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="486"/>
+        <location filename="../man_applet.cpp" line="490"/>
         <source>Text Files</source>
         <translation>テキストファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="491"/>
+        <location filename="../man_applet.cpp" line="495"/>
         <source>BER Files</source>
         <translation>BERファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="496"/>
+        <location filename="../man_applet.cpp" line="500"/>
         <source>Config Files</source>
         <translation>設定ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="501"/>
-        <location filename="../man_applet.cpp" line="539"/>
+        <location filename="../man_applet.cpp" line="505"/>
+        <location filename="../man_applet.cpp" line="543"/>
         <source>PFX Files</source>
         <translation>PFXファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="506"/>
+        <location filename="../man_applet.cpp" line="510"/>
         <source>Binary Files</source>
         <translation>バイナリファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="511"/>
+        <location filename="../man_applet.cpp" line="515"/>
         <source>PKCS7 Files</source>
         <translation>PKCS7ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="516"/>
+        <location filename="../man_applet.cpp" line="520"/>
         <source>JSON Files</source>
         <translation>JSONファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="521"/>
+        <location filename="../man_applet.cpp" line="525"/>
         <source>License Files</source>
         <translation>ライセンスファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="526"/>
+        <location filename="../man_applet.cpp" line="530"/>
         <source>DH Parameter Files</source>
         <translation>DHパラメータファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="535"/>
+        <location filename="../man_applet.cpp" line="539"/>
         <source>PKCS8 Files</source>
         <translation>PKCS7ファイル</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="544"/>
+        <location filename="../man_applet.cpp" line="548"/>
         <source>All Files (*.*)</source>
         <translation>すべてのファイル(*.*)</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="640"/>
-        <location filename="../man_applet.cpp" line="665"/>
+        <location filename="../man_applet.cpp" line="644"/>
+        <location filename="../man_applet.cpp" line="669"/>
         <source>Open %1</source>
         <translation>%1を開く</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="690"/>
-        <location filename="../man_applet.cpp" line="720"/>
+        <location filename="../man_applet.cpp" line="694"/>
+        <location filename="../man_applet.cpp" line="724"/>
         <source>Save %1</source>
         <translation>%1を保存</translation>
     </message>
     <message>
-        <location filename="../man_applet.cpp" line="741"/>
+        <location filename="../man_applet.cpp" line="745"/>
         <source>Open Directory</source>
         <translation>ディレクトリを開く</translation>
     </message>
@@ -11036,24 +11036,24 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="121"/>
-        <location filename="../sign_dlg.cpp" line="122"/>
-        <location filename="../sign_dlg.cpp" line="154"/>
+        <location filename="../sign_dlg.cpp" line="127"/>
+        <location filename="../sign_dlg.cpp" line="128"/>
+        <location filename="../sign_dlg.cpp" line="160"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="152"/>
+        <location filename="../sign_dlg.cpp" line="158"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="153"/>
+        <location filename="../sign_dlg.cpp" line="159"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="435"/>
+        <location filename="../sign_dlg.cpp" line="441"/>
         <source>Select your key</source>
         <translation>鍵を選択してください</translation>
     </message>
@@ -11066,54 +11066,54 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignInit失敗(%1)</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="448"/>
+        <location filename="../sign_dlg.cpp" line="454"/>
         <source>SignInit execution failure [%1]</source>
         <translation>SignInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="467"/>
-        <location filename="../sign_dlg.cpp" line="569"/>
-        <location filename="../sign_dlg.cpp" line="842"/>
+        <location filename="../sign_dlg.cpp" line="473"/>
+        <location filename="../sign_dlg.cpp" line="575"/>
+        <location filename="../sign_dlg.cpp" line="848"/>
         <source>Please enter your data.</source>
         <translation>データを入力してください</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="485"/>
-        <location filename="../sign_dlg.cpp" line="703"/>
+        <location filename="../sign_dlg.cpp" line="491"/>
+        <location filename="../sign_dlg.cpp" line="709"/>
         <source>SignUpdate execution failure [%1]</source>
         <translation>SignUpdate実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="508"/>
+        <location filename="../sign_dlg.cpp" line="514"/>
         <source>SignFinal execution failure [%1]</source>
         <translation>SignFinal実行失敗 [%1]</translation>
-    </message>
-    <message>
-        <location filename="../sign_dlg.cpp" line="581"/>
-        <location filename="../sign_dlg.cpp" line="667"/>
-        <location filename="../sign_dlg.cpp" line="908"/>
-        <source>failed to initialize: %1</source>
-        <translation>初期化(Init)失敗: %1</translation>
     </message>
     <message>
         <location filename="../sign_dlg.cpp" line="587"/>
         <location filename="../sign_dlg.cpp" line="673"/>
         <location filename="../sign_dlg.cpp" line="914"/>
+        <source>failed to initialize: %1</source>
+        <translation>初期化(Init)失敗: %1</translation>
+    </message>
+    <message>
+        <location filename="../sign_dlg.cpp" line="593"/>
+        <location filename="../sign_dlg.cpp" line="679"/>
+        <location filename="../sign_dlg.cpp" line="920"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="612"/>
+        <location filename="../sign_dlg.cpp" line="618"/>
         <source>Sign execution failure [%1]</source>
         <translation>Sign実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="695"/>
+        <location filename="../sign_dlg.cpp" line="701"/>
         <source>failed to read file: %1</source>
         <translation>ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="927"/>
+        <location filename="../sign_dlg.cpp" line="933"/>
         <source>Thread task is running</source>
         <translation>スレッド処理を実行中です</translation>
     </message>
@@ -11126,29 +11126,29 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">SignUpdate実行失敗: %1</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="749"/>
-        <location filename="../sign_dlg.cpp" line="784"/>
+        <location filename="../sign_dlg.cpp" line="755"/>
+        <location filename="../sign_dlg.cpp" line="790"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>InitまたはUpdate状態では実行できません</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="791"/>
+        <location filename="../sign_dlg.cpp" line="797"/>
         <source>There is no object</source>
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="826"/>
+        <location filename="../sign_dlg.cpp" line="832"/>
         <source>SignRecoverInit execution failure [%1]</source>
         <translation>SignRecoverInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="864"/>
+        <location filename="../sign_dlg.cpp" line="870"/>
         <source>SignRecover execution failure [%1]</source>
         <translation>SignRecover実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="644"/>
-        <location filename="../sign_dlg.cpp" line="939"/>
+        <location filename="../sign_dlg.cpp" line="650"/>
+        <location filename="../sign_dlg.cpp" line="945"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
     </message>
@@ -11226,7 +11226,7 @@ Do you want to delete the file and continue?</source>
         <translation>自動初期化</translation>
     </message>
     <message>
-        <location filename="../sign_dlg.cpp" line="549"/>
+        <location filename="../sign_dlg.cpp" line="555"/>
         <source>This feature requires a license.</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
@@ -11776,62 +11776,62 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">HSM管理で鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="123"/>
-        <location filename="../verify_dlg.cpp" line="124"/>
-        <location filename="../verify_dlg.cpp" line="159"/>
+        <location filename="../verify_dlg.cpp" line="130"/>
+        <location filename="../verify_dlg.cpp" line="131"/>
+        <location filename="../verify_dlg.cpp" line="166"/>
         <source>Hex value</source>
         <translation>16進数値</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="157"/>
+        <location filename="../verify_dlg.cpp" line="164"/>
         <source>Select a key from HSM Manager</source>
         <translation>HSMマネージャーから鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="158"/>
+        <location filename="../verify_dlg.cpp" line="165"/>
         <source>ObjectID</source>
         <translation>オブジェクトID</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="403"/>
+        <location filename="../verify_dlg.cpp" line="410"/>
         <source>Select your key</source>
         <translation>鍵を選択してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="441"/>
+        <location filename="../verify_dlg.cpp" line="448"/>
         <source>VerifyInit execution failure [%1]</source>
         <translation>VerifyInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="457"/>
-        <location filename="../verify_dlg.cpp" line="575"/>
+        <location filename="../verify_dlg.cpp" line="464"/>
+        <location filename="../verify_dlg.cpp" line="582"/>
         <source>Please enter your data.</source>
         <translation>データを入力してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="476"/>
+        <location filename="../verify_dlg.cpp" line="483"/>
         <source>VerifyUpdate execution failure [%1]</source>
         <translation>VerifyUpdate実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="492"/>
+        <location filename="../verify_dlg.cpp" line="499"/>
         <source>Please enter a signature.</source>
         <translation>署名を入力してください。</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="595"/>
-        <location filename="../verify_dlg.cpp" line="685"/>
-        <location filename="../verify_dlg.cpp" line="909"/>
+        <location filename="../verify_dlg.cpp" line="602"/>
+        <location filename="../verify_dlg.cpp" line="692"/>
+        <location filename="../verify_dlg.cpp" line="916"/>
         <source>failed to initialize: %1</source>
         <translation>初期化(Init)失敗: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="713"/>
+        <location filename="../verify_dlg.cpp" line="720"/>
         <source>failed to read file: %1</source>
         <translation>ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="928"/>
+        <location filename="../verify_dlg.cpp" line="935"/>
         <source>Thread task is running</source>
         <translation>スレッド処理を実行中です</translation>
     </message>
@@ -11844,35 +11844,35 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">署名値を入力してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="511"/>
-        <location filename="../verify_dlg.cpp" line="630"/>
-        <location filename="../verify_dlg.cpp" line="869"/>
+        <location filename="../verify_dlg.cpp" line="518"/>
+        <location filename="../verify_dlg.cpp" line="637"/>
+        <location filename="../verify_dlg.cpp" line="876"/>
         <source>Signature value is incorrect [%1]</source>
         <translation>署名値が一致しません [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="516"/>
-        <location filename="../verify_dlg.cpp" line="635"/>
-        <location filename="../verify_dlg.cpp" line="875"/>
+        <location filename="../verify_dlg.cpp" line="523"/>
+        <location filename="../verify_dlg.cpp" line="642"/>
+        <location filename="../verify_dlg.cpp" line="882"/>
         <source>Signature value is correct</source>
         <translation>署名値が一致します</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="555"/>
+        <location filename="../verify_dlg.cpp" line="562"/>
         <source>This feature requires a license.</source>
         <translation>この機能にはライセンスが必要です。</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="583"/>
-        <location filename="../verify_dlg.cpp" line="674"/>
-        <location filename="../verify_dlg.cpp" line="858"/>
+        <location filename="../verify_dlg.cpp" line="590"/>
+        <location filename="../verify_dlg.cpp" line="681"/>
+        <location filename="../verify_dlg.cpp" line="865"/>
         <source>Please enter signature.</source>
         <translation>署名値を入力してください</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="601"/>
-        <location filename="../verify_dlg.cpp" line="691"/>
-        <location filename="../verify_dlg.cpp" line="915"/>
+        <location filename="../verify_dlg.cpp" line="608"/>
+        <location filename="../verify_dlg.cpp" line="698"/>
+        <location filename="../verify_dlg.cpp" line="922"/>
         <source>Init execution is required</source>
         <translation>Initの実行が必要です</translation>
     </message>
@@ -11881,29 +11881,29 @@ Do you want to delete the file and continue?</source>
         <translation type="vanished">ファイルの読み込み失敗: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="721"/>
+        <location filename="../verify_dlg.cpp" line="728"/>
         <source>VerifyUpdate execution failure: %1</source>
         <translation>VerifyUpdate実行失敗: %1</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="767"/>
-        <location filename="../verify_dlg.cpp" line="802"/>
+        <location filename="../verify_dlg.cpp" line="774"/>
+        <location filename="../verify_dlg.cpp" line="809"/>
         <source>Cannot be run in Init or Update state</source>
         <translation>InitまたはUpdate状態では実行できません</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="809"/>
+        <location filename="../verify_dlg.cpp" line="816"/>
         <source>There is no object</source>
         <translation>オブジェクトがありません</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="843"/>
+        <location filename="../verify_dlg.cpp" line="850"/>
         <source>VerifyRecoverInit execution failure [%1]</source>
         <translation>VerifyRecoverInit実行失敗 [%1]</translation>
     </message>
     <message>
-        <location filename="../verify_dlg.cpp" line="655"/>
-        <location filename="../verify_dlg.cpp" line="940"/>
+        <location filename="../verify_dlg.cpp" line="662"/>
+        <location filename="../verify_dlg.cpp" line="947"/>
         <source>Find source file</source>
         <translation>ソースファイルを参照してください</translation>
     </message>

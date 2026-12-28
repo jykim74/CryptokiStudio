@@ -121,6 +121,10 @@ void MainWindow::dragEnterEvent(QDragEnterEvent *event)
 void MainWindow::closeEvent(QCloseEvent *event)
 {
     manApplet->log( "Close CryptokiStudio" );
+    if( manApplet->cryptokiAPI() )
+    {
+        manApplet->cryptokiAPI()->Finalize( NULL );
+    }
 
     exit(0);
 }

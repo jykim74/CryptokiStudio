@@ -583,6 +583,7 @@ int EncryptDlg::clickInit()
     int rv = -1;
     CK_MECHANISM sMech;
     update_cnt_ = 0;
+    init_mode_ = mInputTab->currentIndex();
 
     memset( &sMech, 0x00, sizeof(sMech));
 
@@ -692,15 +693,15 @@ int EncryptDlg::clickFinal()
     JS_BIN_set( &binEncPart, sEnc, uEncLen );
     status_type_ = STATUS_FINAL;
 
-    if( mInputTab->currentIndex() == 0 )
-    {
-        QString strOutput = getStringFromBIN( &binEncPart, DATA_HEX );
-        mOutputText->appendPlainText( strOutput );
-    }
-    else
+    if( init_mode_ == 1 )
     {
         QString strDstPath = mDstFileText->text();
         JS_BIN_fileAppend( &binEncPart, strDstPath.toLocal8Bit().toStdString().c_str() );
+    }
+    else
+    {
+        QString strOutput = getStringFromBIN( &binEncPart, DATA_HEX );
+        mOutputText->appendPlainText( strOutput );
     }
 
     JS_BIN_reset( &binEncPart );

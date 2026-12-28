@@ -88,6 +88,7 @@ private:
     EncryptThread* thread_;
     int update_cnt_;
     int status_type_ = -1;
+    int init_mode_ = 0;
 };
 
 #endif // ENCRYPT_DLG_H

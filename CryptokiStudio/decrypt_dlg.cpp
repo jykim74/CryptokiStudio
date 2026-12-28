@@ -626,6 +626,7 @@ int DecryptDlg::clickInit()
 {
     int rv = -1;
     update_cnt_ = 0;
+    init_mode_ = mInputTab->currentIndex();
 
     if( mObjectText->text().isEmpty() )
     {
@@ -757,15 +758,15 @@ int DecryptDlg::clickFinal()
 
     JS_BIN_set( &binDecPart, sDec, uDecLen );
 
-    if( mInputTab->currentIndex() == 0 )
-    {
-        QString strDec = getStringFromBIN( &binDecPart, mOutputCombo->currentText() );
-        mOutputText->appendPlainText( strDec );
-    }
-    else
+    if( init_mode_ == 1 )
     {
         QString strDstPath = mDstFileText->text();
         JS_BIN_fileAppend( &binDecPart, strDstPath.toLocal8Bit().toStdString().c_str() );
+    }
+    else
+    {
+        QString strDec = getStringFromBIN( &binDecPart, mOutputCombo->currentText() );
+        mOutputText->appendPlainText( strDec );
     }
 
     status_type_ = STATUS_FINAL;

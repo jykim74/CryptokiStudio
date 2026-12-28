@@ -503,8 +503,6 @@ void HsmManDlg::loadCertList()
         rv = pP11->GetAttributeValue2( slot_info_.getSessionHandle(), hObjects[i], CKA_ID, &binID );
         if( rv != CKR_OK ) continue;
 
-        if( binID.nLen < 1 ) continue;
-
         if( mCertKeyPairCheck->isChecked() == true )
         {
             long hPri = pP11->getHandle( slot_info_.getSessionHandle(), CKO_PRIVATE_KEY, &binID );
@@ -612,8 +610,6 @@ void HsmManDlg::loadPublicList()
         rv = pP11->GetAttributeValue2( slot_info_.getSessionHandle(), hObjects[i], CKA_ID, &binID );
         if( rv != CKR_OK ) goto end;
 
-        if( binID.nLen < 1 ) continue;
-
         JS_BIN_string( &binLabel, &pLabel );
         memcpy( &nKeyType, binKeyType.pVal, binKeyType.nLen );
 
@@ -692,9 +688,6 @@ void HsmManDlg::loadPrivateList()
     rv = pP11->FindObjects( slot_info_.getSessionHandle(), hObjects, uMaxObjCnt, &uObjCnt );
     if( rv != CKR_OK ) goto end;
 
-
-
-
     for( int i = 0; i < uObjCnt; i++ )
     {
         char *pLabel = NULL;
@@ -708,8 +701,6 @@ void HsmManDlg::loadPrivateList()
 
         rv = pP11->GetAttributeValue2( slot_info_.getSessionHandle(), hObjects[i], CKA_ID, &binID );
         if( rv != CKR_OK ) goto end;
-
-        if( binID.nLen < 1 ) continue;
 
         JS_BIN_string( &binLabel, &pLabel );
         memcpy( &nKeyType, binKeyType.pVal, binKeyType.nLen );
@@ -803,8 +794,6 @@ void HsmManDlg::loadSecretList()
 
         rv = pP11->GetAttributeValue2( slot_info_.getSessionHandle(), hObjects[i], CKA_ID, &binID );
         if( rv != CKR_OK ) goto end;
-
-        if( binID.nLen < 1 ) continue;
 
         JS_BIN_string( &binLabel, &pLabel );
         memcpy( &nKeyType, binKeyType.pVal, binKeyType.nLen );

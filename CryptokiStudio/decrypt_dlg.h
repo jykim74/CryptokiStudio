@@ -87,6 +87,7 @@ private:
 
     SlotInfo slot_info_;
     int slot_index_ = -1;
+    int init_mode_ = 0;
 
     DecryptThread* thread_;
     int update_cnt_;

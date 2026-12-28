@@ -1919,7 +1919,7 @@ int CAVPDlg::makeAEData( const BIN *pKey, const BIN *pIV, const BIN *pPT, const 
     {
         setAES_GCMParam( pIV, pAAD, nTagLen, &sMech );
     }
-    else if( sMech.mechanism == CKM_AES_GCM )
+    else if( sMech.mechanism == CKM_AES_CCM )
     {
         setAES_CCMParam( pIV, pAAD, nSrcLen, nTagLen, &sMech );
     }
@@ -2104,7 +2104,7 @@ int CAVPDlg::makeHashData( int nLen, const BIN *pVal )
     nOutLen = sizeof(sOut);
     memset( sOut, 0x00, nOutLen );
 
-    ret = pAPI->Digest( hSession, pVal->pVal, pVal->nLen, sOut, (CK_ULONG_PTR)&nOutLen );
+    ret = pAPI->Digest( hSession, pVal->pVal, pVal->nLen, sOut, (CK_ULONG *)&nOutLen );
     JS_BIN_set( &binHash, sOut, nOutLen );
 
     if( ret != 0 ) goto end;

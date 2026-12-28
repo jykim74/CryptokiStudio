@@ -8,6 +8,7 @@
 #include "js_pki_x509.h"
 #include "js_pki_tools.h"
 #include "js_http.h"
+#include "js_license.h"
 
 #include <QFileDialog>
 #include <QDate>
@@ -67,7 +68,7 @@ int GetLCNPubKey( BIN *pPubKey )
     int nType = -1;
     if( pPubKey == NULL ) return JSR_ERR;
 
-    const QString strPath = ":/lcn/ECDSA_P256_pub.pem";
+    const QString strPath = JS_LCN_VERSION2_PUB_PATH;
     QFile file( strPath );
 
     if( !file.open(QIODevice::ReadOnly) )
@@ -1433,26 +1434,7 @@ int writePubKeyPEM( const BIN *pPubKey, const QString strPath )
 
     if( pPubKey == NULL ) return -1;
 
-    nKeyType = JS_PKI_getPubKeyType( pPubKey );
-    if( nKeyType < 0 ) return -2;
-
-    switch (nKeyType) {
-    case JS_PKI_KEY_TYPE_RSA:
-        nFileType = JS_PEM_TYPE_RSA_PUBLIC_KEY;
-        break;
-
-    case JS_PKI_KEY_TYPE_ECDSA:
-    case JS_PKI_KEY_TYPE_SM2:
-        nFileType = JS_PEM_TYPE_EC_PUBLIC_KEY;
-        break;
-
-    case JS_PKI_KEY_TYPE_DSA:
-        nFileType = JS_PEM_TYPE_DSA_PUBLIC_KEY;
-        break;
-    default:
-        nFileType = JS_PEM_TYPE_PUBLIC_KEY;
-        break;
-    }
+    nFileType = JS_PEM_TYPE_PUBLIC_KEY;
 
     return JS_BIN_writePEM( pPubKey, nFileType, strPath.toLocal8Bit().toStdString().c_str() );
 }

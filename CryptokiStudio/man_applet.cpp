@@ -170,6 +170,7 @@ int ManApplet::checkLicense()
     BIN binLCN = {0,0};
     BIN binEncLCN = {0,0};
     BIN binPubKey = {0,0};
+    char *pJson = NULL;
 
     QString strEmail = settings_mgr_->getEmail();
     QString strLicense = settings_mgr_->getLicense();
@@ -190,7 +191,8 @@ int ManApplet::checkLicense()
     else
         goto end;
 
-    ret = JS_LCN_decodeJSON( (const char *)binLCN.pVal, &license_ );
+    JS_BIN_string( &binLCN, &pJson );
+    ret = JS_LCN_decodeJSON( pJson, &license_ );
     if( ret != 0 )
     {
 //        elog( QString( "failed to parse license: %1" ).arg( JERR(ret)));
@@ -225,6 +227,7 @@ end :
     JS_BIN_reset( &binLCN );
     JS_BIN_reset( &binEncLCN );
     JS_BIN_reset( &binPubKey );
+    if( pJson ) JS_free( pJson );
 
     return is_license_;
 }

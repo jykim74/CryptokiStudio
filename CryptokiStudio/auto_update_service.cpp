@@ -20,10 +20,10 @@ SINGLETON_IMPL(AutoUpdateService)
 
 namespace  {
 #ifdef Q_OS_WIN32
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcheck/cryptokistudio_win.xml";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokistudio_win.xml";
     const char *kWinSparkleRegPath = "SOFTWARE\\JKLab\\CryptokiStudio\\WinSparkle";
 #else
-    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcheck/cryptokistudio_mac.xml";
+    const char *kSparkleAppcastURI = "https://jykim74.github.io/appcast/cryptokistudio_mac.xml";
 #endif
     const char *kSparkleAlreadyEnableUpdateByDefault = "SparkleAlreadyEnableUpdateByDefault";
 }

@@ -7,7 +7,7 @@
 	<key>CFBundleGetInfoString</key>
         <string>CryptokiStudio Application</string>
 	<key>CFBundleIconFile</key>
-        <string>cryptokistudio.icns</string>
+        <string>CryptokiStudio_64</string>
 	<key>CFBundleIdentifier</key>
         <string>io.github.jykim74.CryptokiStudio</string>
 	<key>CFBundlePackageType</key>
@@ -23,6 +23,6 @@
         <key>SUPublicEDKey</key>
         <string>SlJc/+T+jL7Mrp4PDlfttKS7irAwbwHN4u6vXB3SBvQ=</string>
         <key>SUFeedURL</key>
-        <string>https://jykim74.github.io/appcast/cryptokistudio_appcast_mac.xml</string>
+        <string>https://jykim74.github.io/appcast/cryptokistudio_mac.xml</string>
 </dict>
 </plist>

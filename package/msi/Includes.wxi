@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Include Id="CryptokiStudioInclude">
-  <?define CurrentCryptokiStudioVersion="1.0.0" ?>
+  <?define CurrentCryptokiStudioVersion="0.9.9" ?>
 
   <!-- CryptokiStudio Product Guid  -->
-  <?define ProductGuid="A9028173-8FEF-4016-B39B-C9C605FAA80A" ?> <!-- Version 1.0.0 -->
+  <?define ProductGuid="A9028173-8FEF-4016-B39B-C9C605FAA80A" ?> <!-- Version 0.9.9 -->
 
   <?define CurrentUpdateGuid="453FC6AE-5A81-403D-9DB1-E6B5529CA42B" ?>
   <?define GuidOfCustomComponent="453FC6AE-5A81-403D-9DB1-E6B5529CA42C" ?>

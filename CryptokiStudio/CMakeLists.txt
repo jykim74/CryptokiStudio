@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.5)
 
 project(CryptokiStudio
-    VERSION 1.0.0
+    VERSION 0.9.9
     DESCRIPTION "CryptokiStudio Application"
     LANGUAGES CXX )
 

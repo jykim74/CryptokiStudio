@@ -10,7 +10,7 @@ The information and download links in this guide are based on the supplied proje
 
 Executable files are available for download for Windows 64-bit, macOS (Intel), and Linux 64-bit.
 
-[CryptokiStudio Download](https://jykim74.github.io/jklab/cryptokistudio/download/)
+[CryptokiStudio Download](https://jykim74.github.io/jklab/cryptokistudio/)
 
 ## What you can do
 

@@ -534,6 +534,10 @@ void HsmManDlg::loadCertList()
         }
 
         if( pDN ) JS_free( pDN );
+
+        JS_BIN_reset( &binID );
+        JS_BIN_reset( &binLabel );
+        JS_BIN_reset( &binDN );
     }
 
 end :
@@ -631,6 +635,10 @@ void HsmManDlg::loadPublicList()
             JS_free( pLabel );
             pLabel = NULL;
         }
+
+        JS_BIN_reset( &binLabel );
+        JS_BIN_reset( &binKeyType );
+        JS_BIN_reset( &binID );
     }
 
 end :
@@ -723,6 +731,10 @@ void HsmManDlg::loadPrivateList()
             JS_free( pLabel );
             pLabel = NULL;
         }
+
+        JS_BIN_reset( &binLabel );
+        JS_BIN_reset( &binKeyType );
+        JS_BIN_reset( &binID );
     }
 
 end :
@@ -816,6 +828,10 @@ void HsmManDlg::loadSecretList()
             JS_free( pLabel );
             pLabel = NULL;
         }
+
+        JS_BIN_reset( &binLabel );
+        JS_BIN_reset( &binKeyType );
+        JS_BIN_reset( &binID );
     }
 
 end :
